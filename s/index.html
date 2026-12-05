@@ -523,10 +523,11 @@
             const box = document.getElementById("adminResult");
             const email = document.getElementById("targetEmail").value.trim();
 
-            if (!email || !email.endsWith("@misemi-ya.net")) {
-                alert("有効な大学メールアドレス（@misemi-ya.net）を入力してください。");
+            if (!email || (!email.endsWith("@misemi-ya.net") && !email.endsWith("@m365.ucs.mikade.jp"))) {
+                alert("有効な大学メールアドレスを入力してください。");
                 return;
             }
+
             if (!lastReading) {
                 alert("先にカードを読み取ってください。");
                 return;
