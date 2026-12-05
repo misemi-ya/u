@@ -518,12 +518,22 @@
             }
         }
 
-        // 管理者用：カードとメールアドレスの紐づけを保存(サーバーのDBに保存)
+                // 管理者用：カードとメールアドレスの紐づけを保存(サーバーのDBに保存)
         async function saveCardMapping() {
             const box = document.getElementById("adminResult");
             const email = document.getElementById("targetEmail").value.trim();
 
-            if (!email || (!email.endsWith("@misemi-ya.net") && !email.endsWith("@m365.ucs.mikade.jp"))) {
+            // ★ここに許可するドメインを追加・編集します
+            const allowedDomains = [
+                "@misemi-ya.net",
+                "@m365.ucs.mikade.jp",
+                "@mikade.jp" // ← 追加したいドメインをこのように追記
+            ];
+
+            // 大文字・小文字を区別せずにドメイン一致をチェック
+            const isValidDomain = allowedDomains.some(domain => email.toLowerCase().endsWith(domain));
+
+            if (!email || !isValidDomain) {
                 alert("有効な大学メールアドレスを入力してください。");
                 return;
             }
