@@ -1,1754 +1,1532 @@
 window.JSTAGE_PAPERS = [
   {
-    "title": "鳥羽法皇の信仰 ― 立太子 (AD1103年 )から崩御 (AD1156年 )迄の 53年間の信仰の解析 ―",
-    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_1/_article/-char/ja",
-    "journal": "富士学研究",
+    "title": "「レーザーによる電子の制御とその応用」特集号によせて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/3/53_118/_article/-char/ja",
+    "journal": "レーザー研究",
     "category": "数学"
   },
   {
-    "title": "静岡県における総合型地域スポーツクラブの育成状況とその特性",
-    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_23/_article/-char/ja",
-    "journal": "富士学研究",
+    "title": "極低温環境における電子へのミリ波照射による 量子ビットの実現へ向けて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/3/53_120/_article/-char/ja",
+    "journal": "レーザー研究",
     "category": "物理学"
   },
   {
-    "title": "Distribution of Pleioblastus simonii (Carrière) Nakai and its growth characteristics along Kano River",
-    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_31/_article/-char/ja",
-    "journal": "JOURNAL OF FUJIOLOGY",
+    "title": "オンチップテラヘルツ分光による 超高速グラフェンキャリアダイナミクス測定",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/3/53_125/_article/-char/ja",
+    "journal": "レーザー研究",
     "category": "化学"
   },
   {
-    "title": "Flora of Mt. Suyama in Kosai city, Shizuoka Prefecture",
-    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_35/_article/-char/ja",
-    "journal": "JOURNAL OF FUJIOLOGY",
+    "title": "単一電子をパルス利用した時間分解カソードルミネセンス計測",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/3/53_130/_article/-char/ja",
+    "journal": "レーザー研究",
     "category": "地球科学・天文学"
   },
   {
-    "title": "Flora of 'Waru-sawa and Januke-sawa' in the upper Oi River",
-    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_45/_article/-char/ja",
-    "journal": "JOURNAL OF FUJIOLOGY",
+    "title": "高強度レーザー場で駆動する固体中電子ダイナミクスの 第一原理計算",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/3/53_135/_article/-char/ja",
+    "journal": "レーザー研究",
     "category": "生物学・生命科学・基礎医学"
   },
   {
-    "title": "水と地形と森林と共に60年",
-    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_56/_article/-char/ja",
-    "journal": "富士学研究",
+    "title": "深紫外レーザー高調波光電子分光光源による 仕事関数の精密測定",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/3/53_142/_article/-char/ja",
+    "journal": "レーザー研究",
     "category": "農学・食品科学"
   },
   {
-    "title": "― コロナ禍における進化と継続 ―",
-    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_60/_article/-char/ja",
-    "journal": "富士学研究",
+    "title": "超短パルスレーザーを用いた超高速時間分解電子顕微鏡の開発",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/3/53_147/_article/-char/ja",
+    "journal": "レーザー研究",
     "category": "一般医学・社会医学・看護学"
   },
   {
-    "title": "活力アップへアクセス良好！小山町の町勢要覧",
-    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_63/_article/-char/ja",
-    "journal": "富士学研究",
+    "title": "「レーザーを利用した液体・ソフトマテリアルの制御と 応用に関する研究進展」特集号によせて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/11/53_578/_article/-char/ja",
+    "journal": "レーザー研究",
     "category": "臨床医学"
   },
   {
-    "title": "変わりゆく富士山の森",
-    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_67/_article/-char/ja",
-    "journal": "富士学研究",
+    "title": "レーザー局所加熱を利用した水蒸気リッチマイクロバブルの 生成と制御",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/11/53_580/_article/-char/ja",
+    "journal": "レーザー研究",
     "category": "歯学"
+  },
+  {
+    "title": "二光子バブルプリンティング －超広域材料対応型レーザー描画プロセス－",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/11/53_585/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "薬学"
+  },
+  {
+    "title": "マルチマテリアル・マイクロ光造形技術の進展",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/11/53_590/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "一般工学・総合工学"
+  },
+  {
+    "title": "レーザーアブレーションによる結晶化の制御 －核発生・成長・種結晶化・多形転移制御への応用－",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/11/53_595/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "ナノ・材料科学"
+  },
+  {
+    "title": "マイクロ流体デバイスにおけるフェムト秒レーザー誘起衝撃力を 用いた細胞分取",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/11/53_601/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "建築学・土木工学"
+  },
+  {
+    "title": "レーザーを用いたハイドロゲル表面および内部への 微細構造作製とその応用",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/11/53_606/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "機械工学"
+  },
+  {
+    "title": "汎用ナノ秒レーザー誘起バブルを用いた特殊加工およびその応用",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/11/53_611/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "電気電子工学"
+  },
+  {
+    "title": "Laser Induced Forward Transfer of Ultrahigh Viscosity Metallic Paste with Light Possessing a Helical Wavefront",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/11/53_616/_article/-char/ja",
+    "journal": "The Review of Laser Engineering",
+    "category": "情報科学"
+  },
+  {
+    "title": "「レーザー加工に応用されるビーム成形技術」特集号によせて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/4/53_172/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "環境学"
+  },
+  {
+    "title": "レーザー溶接ヘッドによるビーム整形と溶接品質の向上",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/4/53_174/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "学際科学"
+  },
+  {
+    "title": "ダイナミックビームレーザーによるレーザー溶接",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/4/53_180/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "哲学・宗教"
+  },
+  {
+    "title": "屈折型素子によるレーザービームシェイピング技術",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/4/53_185/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "文学・言語学・芸術学"
+  },
+  {
+    "title": "高出力半導体レーザーの様々なビーム成形技術による 加工事例と最新動向",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/4/53_191/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "人類学・史学・地理学"
+  },
+  {
+    "title": "銅の高品質加工を実現するBlue-IR ハイブリッドレーザー技術と 高出力青色レーザーの展望",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/4/53_198/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "法学・政治学"
+  },
+  {
+    "title": "「中赤外光のレーザー研究最前線 ～診断・分析・加工応用技術の進展」特集号によせて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/9/53_470/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "経済学・経営学"
+  },
+  {
+    "title": "中赤外光熱変換分光法による無侵襲血中成分分析",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/9/53_472/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "社会学"
+  },
+  {
+    "title": "中赤外フォトサーマル顕微鏡を用いた生細胞イメージング",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/9/53_478/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "心理学・教育学"
+  },
+  {
+    "title": "中赤外キャビティリングダウン分光法を用いた放射性炭素分析",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/9/53_483/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "数学"
+  },
+  {
+    "title": "中赤外加工用レーザーが切り拓く材料加工の新局面",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/9/53_489/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "物理学"
+  },
+  {
+    "title": "中赤外レーザーによる分子振動共鳴光マニピュレーション",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/9/53_495/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "化学"
+  },
+  {
+    "title": "赤外波形整形パルスによる分子の高振動励起と反応制御",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/9/53_501/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "地球科学・天文学"
+  },
+  {
+    "title": "「中赤外光のレーザー研究最前線～光源技術の進展」特集号によせて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/8/53_406/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "生物学・生命科学・基礎医学"
+  },
+  {
+    "title": "超小型・波長チューナブル量子カスケードレーザーの開発",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/8/53_408/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "農学・食品科学"
+  },
+  {
+    "title": "フォトニック結晶を用いた面発光型量子カスケードレーザー",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/8/53_414/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "一般医学・社会医学・看護学"
+  },
+  {
+    "title": "広帯域中赤外光周波数コム光源とデュアルコム分光",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/8/53_419/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "臨床医学"
+  },
+  {
+    "title": "高出力中赤外レーザー技術の進展とその応用",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/8/53_424/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "歯学"
+  },
+  {
+    "title": "フェムト秒ツリウム再生増幅器を励起光とした 同軸広帯域中赤外光パラメトリック増幅器",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/8/53_429/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "薬学"
+  },
+  {
+    "title": "プラズモニクスによる狭帯域赤外放射制御技術",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/8/53_434/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "一般工学・総合工学"
+  },
+  {
+    "title": "「先端レーザーを支える材料技術」特集号によせて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/2/53_58/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "ナノ・材料科学"
+  },
+  {
+    "title": "材料技術の進歩がもたらす次世代パワーレーザー",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/2/53_60/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "建築学・土木工学"
+  },
+  {
+    "title": "極限高出力レーザーのための透明セラミックス",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/2/53_65/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "機械工学"
+  },
+  {
+    "title": "異方性セラミックスにおける結晶配向制御プロセスの開発",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/2/53_70/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "電気電子工学"
+  },
+  {
+    "title": "高出力レーザー用磁気光学材料",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/2/53_75/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "情報科学"
+  },
+  {
+    "title": "Room Temperature Bonded Structures for Novel Laser Devices",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/2/53_79/_article/-char/ja",
+    "journal": "The Review of Laser Engineering",
+    "category": "環境学"
+  },
+  {
+    "title": "極限波長への変換に向けた擬似位相整合水晶",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/2/53_83/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "学際科学"
+  },
+  {
+    "title": "半導体擬似位相整合非線形波長変換素子の最新動向",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/2/53_89/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "哲学・宗教"
+  },
+  {
+    "title": "「回折光学素子とその応用」特集号によせて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/10/53_531/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "文学・言語学・芸術学"
+  },
+  {
+    "title": "回折光学素子を用いたパターン整形と3 次元計測",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/10/53_532/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "人類学・史学・地理学"
+  },
+  {
+    "title": "ホログラフィック光学素子を用いたコンタクトレンズ型ディスプレイ",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/10/53_537/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "法学・政治学"
+  },
+  {
+    "title": "回折光学素子のヘッドマウントディスプレイへの応用",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/10/53_541/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "経済学・経営学"
+  },
+  {
+    "title": "Diffractive Optical Elements for High-Energy and Intense Laser Applications",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/10/53_547/_article/-char/ja",
+    "journal": "The Review of Laser Engineering",
+    "category": "社会学"
+  },
+  {
+    "title": "オゾン混合気体を用いた回折光学素子",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/10/53_554/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "心理学・教育学"
+  },
+  {
+    "title": "「新機能付与材料創成のためのレーザー微細加工の進展」によせて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/1/53_4/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "数学"
+  },
+  {
+    "title": "ナノ構造が発現する抗微生物作用",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/1/53_5/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "物理学"
+  },
+  {
+    "title": "生体親和性向上のためのナノ周期構造形成と均一性の評価法",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/1/53_10/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "化学"
+  },
+  {
+    "title": "Si 太陽電池性能向上のためのナノドット構造形成",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/1/53_15/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "地球科学・天文学"
+  },
+  {
+    "title": "ナノ構造形成を解析するための3 次元電磁粒子シミュレーション",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/1/53_20/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "生物学・生命科学・基礎医学"
+  },
+  {
+    "title": "超短パルスレーザー照射によるダイヤモンド窒素－空孔中心の形成",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/1/53_26/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "農学・食品科学"
+  },
+  {
+    "title": "レーザー加工で作製した表面マイクロ構造の天文観測分野への応用",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/1/53_31/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "一般医学・社会医学・看護学"
+  },
+  {
+    "title": "Clinical Communication Models: A Solution to Teaching at Lower Levels?",
+    "url": "https://www.jstage.jst.go.jp/article/nexus/10/2/10_8/_article/-char/ja",
+    "journal": "Nursing English Nexus",
+    "category": "臨床医学"
+  },
+  {
+    "title": "An Investigation of Levels and Subtypes of Second Language Writing Anxiety in Japanese Nursing Students",
+    "url": "https://www.jstage.jst.go.jp/article/nexus/10/2/10_13/_article/-char/ja",
+    "journal": "Nursing English Nexus",
+    "category": "歯学"
+  },
+  {
+    "title": "Identifying Challenges in Applying the AAC&U VALUE Rubrics: A Preliminary Study of Japanese Nursing Students’ Perceptions of Short-term Study Abroad Programs",
+    "url": "https://www.jstage.jst.go.jp/article/nexus/10/2/10_24/_article/-char/ja",
+    "journal": "Nursing English Nexus",
+    "category": "薬学"
+  },
+  {
+    "title": "Developing Empathy, Nursing Communication, and Professional Identity through Puppet-Based Maternity Care Dialogues in a First-Year Nursing English Reading Course: An Interdisciplinary Educational Study",
+    "url": "https://www.jstage.jst.go.jp/article/nexus/10/2/10_42/_article/-char/ja",
+    "journal": "Nursing English Nexus",
+    "category": "一般工学・総合工学"
+  },
+  {
+    "title": "Four Stress-Related Loanwords in the Disaster Nursing Section of a Fundamental Nursing Textbook",
+    "url": "https://www.jstage.jst.go.jp/article/nexus/10/2/10_57/_article/-char/ja",
+    "journal": "Nursing English Nexus",
+    "category": "ナノ・材料科学"
+  },
+  {
+    "title": "Supporting Foreign Patients and Families in Japanese Healthcare Settings: Reframing Nursing English Education as Professional Communication for Culturally Responsive Care",
+    "url": "https://www.jstage.jst.go.jp/article/nexus/10/2/10_62/_article/-char/ja",
+    "journal": "Nursing English Nexus",
+    "category": "建築学・土木工学"
+  },
+  {
+    "title": "Incorporating Psychological Inference and Characterization into Nursing English Classes",
+    "url": "https://www.jstage.jst.go.jp/article/nexus/10/2/10_69/_article/-char/ja",
+    "journal": "Nursing English Nexus",
+    "category": "機械工学"
+  },
+  {
+    "title": "Using TED Talks to Enhance Listening Comprehension in a Nursing English Course",
+    "url": "https://www.jstage.jst.go.jp/article/nexus/10/2/10_74/_article/-char/ja",
+    "journal": "Nursing English Nexus",
+    "category": "電気電子工学"
+  },
+  {
+    "title": "Building Nursing Knowledge Before Using Nursing English: Integrating Foundational Nursing Education and Nursing English",
+    "url": "https://www.jstage.jst.go.jp/article/nexus/10/2/10_77/_article/-char/ja",
+    "journal": "Nursing English Nexus",
+    "category": "情報科学"
+  },
+  {
+    "title": "1松尾芭蕉と林羅山の紀行文",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_01/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "環境学"
+  },
+  {
+    "title": "2女性のナラティブに見る三枝和子の文学的倫理観",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_02/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "学際科学"
+  },
+  {
+    "title": "3『経国美談』の空間構成とそのイデオロギー的機能",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_03/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "哲学・宗教"
+  },
+  {
+    "title": "4地震・地下・救済 ―記号論的視座から見た『神の子どもたちはみな踊る』におけるメタファー",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_04/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "文学・言語学・芸術学"
+  },
+  {
+    "title": "5中国語母語話者における日本語学習 「漢字–仮名協調モデル」の純仮名モデルに対する優越性の認知科学的検討",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_05/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "人類学・史学・地理学"
+  },
+  {
+    "title": "6心理的安全性概念の理論的整理と再定位 組織文化研究における展開と多職種連携への示唆",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_06/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "法学・政治学"
+  },
+  {
+    "title": "7デジタルメディア利用による日本語専攻学習者の異文化間コミュニケーション能力の二重的形成メカニズムに関する研究",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_07/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "経済学・経営学"
+  },
+  {
+    "title": "8中国の「応用型大学」における日本語通訳教育の実態と課題",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_08/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "社会学"
+  },
+  {
+    "title": "9『日本文学概論』における問題志向型教学モデルの構築 中国の自主的知識体系に基づく考察",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_09/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "心理学・教育学"
+  },
+  {
+    "title": "10内藤湖南の「江南」認識の二重性",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_10/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "数学"
+  },
+  {
+    "title": "11 18世紀の中日図像・文字資料に見る身体表象と国別認識 琉球と琉球人を例として",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_11/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "物理学"
+  },
+  {
+    "title": "12 長崎華僑社会の近代的転向 広東籍華僑の動向を手がかりとして",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_12/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "化学"
+  },
+  {
+    "title": "13 世阿弥能楽論における観客認識 足利義満の「見物」と世阿弥の「花」を手がかりに",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_13/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "地球科学・天文学"
+  },
+  {
+    "title": "14 「汽・滊」の字形競合をめぐる近代東アジアの訳語形成史",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_14/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "生物学・生命科学・基礎医学"
+  },
+  {
+    "title": "15 翻訳における注釈付加の論拠、限界、選択",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_15/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "農学・食品科学"
+  },
+  {
+    "title": "16手書きに託される想い（その3） 揮毫、石材への刻字に思う",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_16/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "一般医学・社会医学・看護学"
+  },
+  {
+    "title": "17 「外語知らずの外語教え」",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_17/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "臨床医学"
+  },
+  {
+    "title": "18 コトバの裏にある文化",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_18/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "歯学"
+  },
+  {
+    "title": "19 機関誌『日本言語文化研究』原稿募集",
+    "url": "https://www.jstage.jst.go.jp/article/nhhggbkkk/15/0/15_19/_article/-char/ja",
+    "journal": "日本言語文化研究",
+    "category": "薬学"
+  },
+  {
+    "title": "巻頭言",
+    "url": "https://www.jstage.jst.go.jp/article/nhta/1/0/1_1/_article/-char/ja",
+    "journal": "日本ホスピタリティ観光学会学術論文集",
+    "category": "一般工学・総合工学"
+  },
+  {
+    "title": "顧客と販売員との類似性が拓く旅行業リアル店舗の未来 —関係的経験価値の形成メカニズムに関する質的分析—",
+    "url": "https://www.jstage.jst.go.jp/article/nhta/1/0/1_2/_article/-char/ja",
+    "journal": "日本ホスピタリティ観光学会学術論文集",
+    "category": "ナノ・材料科学"
+  },
+  {
+    "title": "ロジスティック回帰分析による登録DMOのKPI達成要因 —財源構造・支出配分・組織属性からの実証分析—",
+    "url": "https://www.jstage.jst.go.jp/article/nhta/1/0/1_9/_article/-char/ja",
+    "journal": "日本ホスピタリティ観光学会学術論文集",
+    "category": "建築学・土木工学"
+  },
+  {
+    "title": "地域価値の再創造と交通インフラの観光活用 北海道陸別町における廃線活用した「りくべつ鉄道」",
+    "url": "https://www.jstage.jst.go.jp/article/nhta/1/0/1_16/_article/-char/ja",
+    "journal": "日本ホスピタリティ観光学会学術論文集",
+    "category": "機械工学"
+  },
+  {
+    "title": "MICE産業における女性のキャリア形成に関する考察 —キャリアアンカー、心理的エンパワーメントと心理的安全性の視点から—",
+    "url": "https://www.jstage.jst.go.jp/article/nhta/1/0/1_22/_article/-char/ja",
+    "journal": "日本ホスピタリティ観光学会学術論文集",
+    "category": "電気電子工学"
+  },
+  {
+    "title": "八王子花街における伝統的ホスピタリティの実践と持続可能な観光開発 文化的真正性と地域ウェルビーイングの視点から",
+    "url": "https://www.jstage.jst.go.jp/article/nhta/1/0/1_29/_article/-char/ja",
+    "journal": "日本ホスピタリティ観光学会学術論文集",
+    "category": "情報科学"
+  },
+  {
+    "title": "はじめに",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_i/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "環境学"
+  },
+  {
+    "title": "Magnetotelluric and Network-MT surveys in a seismogenic zone around western Ibaraki Prefecture",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_7/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "学際科学"
+  },
+  {
+    "title": "A comprehensive study of the Kikai Caldera Volcano: A giant caldera eruption and its current state",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_10/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "哲学・宗教"
+  },
+  {
+    "title": "MT法の現場測定について考える",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_11/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "文学・言語学・芸術学"
+  },
+  {
+    "title": "上越線沿いで測定したMT観測データをTRACMTを用いて解析した事例の紹介",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_15/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "人類学・史学・地理学"
+  },
+  {
+    "title": "Preliminary Report on Broadband Magnetotelluric Survey on Sakurajima Island",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_23/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "法学・政治学"
+  },
+  {
+    "title": "2011年東北地方太平洋沖地震に誘発された箱根の火山活動",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_26/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "経済学・経営学"
+  },
+  {
+    "title": "AMT 法による福島県土湯温泉源泉地域の浅部熱水系構造解明",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_38/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "社会学"
+  },
+  {
+    "title": "3-D比抵抗モデルによる沈み込み帯の不均質性と火山形成への影響評価 ：ニュージーランドー九州の比較",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_40/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "心理学・教育学"
+  },
+  {
+    "title": "巨大地震に対する大規模カルデラの応答とレオロジー特性",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_44/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "数学"
+  },
+  {
+    "title": "3-D FEM with Exponential Shape Functions and Non-conforming Hexahedral Elements for Analyzing Resistivity Variations at Inferno Crater Lake",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_48/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "物理学"
+  },
+  {
+    "title": "Feasibility Evaluation of ACTIVE Electromagnetic Monitoring System at Izu-Oshima Using 3-D Unstructured Finite-Element Analysis",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_49/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "化学"
+  },
+  {
+    "title": "2011年霧島新燃岳噴火後における磁化構造の時空間変化",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_53/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "地球科学・天文学"
+  },
+  {
+    "title": "2025年草津白根山活発化に伴う地磁気変化",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_56/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "生物学・生命科学・基礎医学"
+  },
+  {
+    "title": "函館平野西縁断層帯海域延長部におけるドローン空中磁気探査の適用",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_58/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "農学・食品科学"
+  },
+  {
+    "title": "北海道羅臼間欠泉で得られた地電位観測データ",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_59/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "一般医学・社会医学・看護学"
+  },
+  {
+    "title": "秋田県・後生掛温泉地域の自然電位の統計解析と将来予測",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_65/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "臨床医学"
+  },
+  {
+    "title": "Preliminary report on monitoring EM signal associated with slow slip events in the Hikurangi subduction zone off New Zealand",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_66/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "歯学"
+  },
+  {
+    "title": "3次元インバージョンによる2004年新潟県中越地震震源域の比抵抗構造の再解析",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_67/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "薬学"
+  },
+  {
+    "title": "Highly deformed fluid-rich weak zones and locked sections of the North Anatolian fault beneath the Marmara Sea",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_69/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "一般工学・総合工学"
+  },
+  {
+    "title": "広帯域MT法探査による伊豆半島周辺の比抵抗構造モデリングと解釈",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_71/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "ナノ・材料科学"
+  },
+  {
+    "title": "紀伊半島で観測された広帯域 MT 法データの時系列解析",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_74/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "建築学・土木工学"
+  },
+  {
+    "title": "東日本大震災に関する巡検報告 ―防災・地域の記憶・文化―",
+    "url": "https://www.jstage.jst.go.jp/article/pcaw/2026/0/2026_76/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "機械工学"
+  },
+  {
+    "title": "Clinically recognized postoperative delirium after elective hip or knee arthroplasty: a retrospective study",
+    "url": "https://www.jstage.jst.go.jp/article/pmr/4/3/4_26-013/_article/-char/ja",
+    "journal": "Preventive Medicine Research",
+    "category": "電気電子工学"
+  },
+  {
+    "title": "Interventional study of low-dose aspirin in familial adenomatous polyposis: the study protocol for J-FAPP Study V",
+    "url": "https://www.jstage.jst.go.jp/article/pmr/4/3/4_26-012/_article/-char/ja",
+    "journal": "Preventive Medicine Research",
+    "category": "情報科学"
+  },
+  {
+    "title": "バーチャル学会2026発表概要集 表紙",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_1/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "環境学"
+  },
+  {
+    "title": "バーチャル学会2026発表概要集 Ⅰ. 目次、Ⅱ. 運営委員長より",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_2/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "学際科学"
+  },
+  {
+    "title": "バーチャル学会2026発表概要集 Ⅲ. 基調講演、Ⅳ. オーガナイズドセッション",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_4/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "哲学・宗教"
+  },
+  {
+    "title": "バーチャル学会2026発表概要集 Ⅴ. ポスター発表",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_5/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "文学・言語学・芸術学"
+  },
+  {
+    "title": "バーチャル学会2026発表概要集 Ⅵ. デモ発表",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_10/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "人類学・史学・地理学"
+  },
+  {
+    "title": "在来馬の系統と祭祀及び文化から見るアジアの地域的アイデンティティの成り立ち",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_12/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "法学・政治学"
+  },
+  {
+    "title": "人間と生成AIによるVRChatワールド構想の比較",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_16/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "経済学・経営学"
+  },
+  {
+    "title": "立体構造予測と分子ドッキングを用いたミカン科植物におけるフラノクマリン生合成酵素候補の機能推定",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_20/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "社会学"
+  },
+  {
+    "title": "旅行者から見たときヨーロッパの物価はどう高いのか―価格水準指数・首都の安宿価格から読み解く―",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_24/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "心理学・教育学"
+  },
+  {
+    "title": "フルスケールVR核融合炉ワールドの作成とクロスプラットフォーム対応",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_28/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "数学"
+  },
+  {
+    "title": "「なでなで」における男性的なアバター",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_32/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "物理学"
+  },
+  {
+    "title": "NNUE 系将棋 AI における低頻度 feature の棋力への影響について",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_36/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "化学"
+  },
+  {
+    "title": "昆虫から学ぶ構造色と紫外線 ― 生物園・科学館における体験型科学展示の実践 ―",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_39/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "地球科学・天文学"
+  },
+  {
+    "title": "コシアカツバメの巣作りと繁殖を観察",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_41/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "生物学・生命科学・基礎医学"
+  },
+  {
+    "title": "留学生向け日本文化学習メタバースの制作プロセス〜異文化間コミュニケーション要件の整理〜",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_44/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "農学・食品科学"
+  },
+  {
+    "title": "肢体不自由のある生徒の視線入力によるメタバース操作の可能性と課題",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_47/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "一般医学・社会医学・看護学"
+  },
+  {
+    "title": "Vtuberは生態系と無関係なのか？",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_51/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "臨床医学"
+  },
+  {
+    "title": "家庭で実践可能なシリコーンゴム造形と型設計支援ツール",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_55/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "歯学"
+  },
+  {
+    "title": "メタバースユーザーにおけるオンライン脱抑制の特徴と親密な対人関係との関連",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_59/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "薬学"
+  },
+  {
+    "title": "手作りのアンテナによる銀河回転速度の計測の試み",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_61/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "一般工学・総合工学"
+  },
+  {
+    "title": "メタバース空間を活用した原子の波動性のデモンストレーション",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_65/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "ナノ・材料科学"
+  },
+  {
+    "title": "IAI Teaching Strategy for Matrices in 3D",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_68/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "建築学・土木工学"
+  },
+  {
+    "title": "車両整備VR教材における3Dリプレイと構造化自己説明支援機能による安全判断支援システムの開発",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_72/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "機械工学"
+  },
+  {
+    "title": "3次元没入環境における教育経路カートグラフィー",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_75/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "電気電子工学"
+  },
+  {
+    "title": "ファイバオプティックプレートによる世界最小プラネタリウム",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_79/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "情報科学"
+  },
+  {
+    "title": "VR空間における現実の食品表示手法の検討",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_83/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "環境学"
+  },
+  {
+    "title": "VRChatにおける岩石薄片の偏光顕微鏡像再現：多色性と複数粒子への拡張",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_87/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "学際科学"
+  },
+  {
+    "title": "VRChatで自分と似た改変をどう受け止めるか：自己表現やアイデンティティ確立との関係",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_89/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "哲学・宗教"
+  },
+  {
+    "title": "VRChatプレイ中のリアルタイムデータアクセスと自動クラウド集約システムの開発",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_93/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "文学・言語学・芸術学"
+  },
+  {
+    "title": "Accessible Chemistry Through Audio: An Experience",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_97/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "人類学・史学・地理学"
+  },
+  {
+    "title": "VRChatにおける「撫でられ」とファントムセンス (VR感覚)の有無による心理的影響",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_101/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "法学・政治学"
+  },
+  {
+    "title": "アバター接触部位の透明化による擬似触覚の低減効果の予備的検討",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_104/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "経済学・経営学"
+  },
+  {
+    "title": "Immersive AI in Virtual Worlds: A Teacher's View",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_108/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "社会学"
+  },
+  {
+    "title": "誰の耳で揃えるか：ネット越しに歌を合わせるための演奏者モニターと配信音声の時間整列",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_112/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "心理学・教育学"
+  },
+  {
+    "title": "3D Gaussian Splattingによる祭り空間のVR再現と情動再現性の評価",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_115/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "数学"
+  },
+  {
+    "title": "ふるさと納税における純流入額と依存度のクラスタリング分析",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_119/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "物理学"
+  },
+  {
+    "title": "地域間の「良きライバル関係」の表出",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_123/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "化学"
+  },
+  {
+    "title": "VR空間における背後の視聴覚情報によるファントムセンスの生起を目的とした実験環境の構築",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_125/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "地球科学・天文学"
+  },
+  {
+    "title": "メタバースにおけるシェーダーを用いた温度表示の一検討",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_128/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "生物学・生命科学・基礎医学"
+  },
+  {
+    "title": "メタバースでの共食行動「VR飯」と体重変化および食生活の質との関連：メタバースヘルスサーベイ2026",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_130/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "農学・食品科学"
+  },
+  {
+    "title": "しょ碁スAIの開発：将棋・囲碁・チェス複合ゲームに対するAlphaZero型強化学習",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_134/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "一般医学・社会医学・看護学"
+  },
+  {
+    "title": "アイドルファンとスポーツ番組に関する予備的研究 ―『SASUKEアイドル予選会』の競技性に着目して―",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_138/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "臨床医学"
+  },
+  {
+    "title": "VR酔いは\"使うほど減る”のか？",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_142/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "歯学"
+  },
+  {
+    "title": "家庭でも最先端の研究を！～砂箱実験での断層形成～",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_144/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "薬学"
+  },
+  {
+    "title": "多層的な「時間」に基づく新規キャラクター論の提示とソーシャルゲーム『ららマジ』を通したその有効性評価",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_148/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "一般工学・総合工学"
+  },
+  {
+    "title": "デジタルネイバーの実態と価値 -メタバース生活者調査からみるデジタル空間の新たな人間関係-",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_152/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "ナノ・材料科学"
+  },
+  {
+    "title": "体験学習を促す自律滑空機設計メタバースの提案",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_156/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "建築学・土木工学"
+  },
+  {
+    "title": "バーチャル学会2026発表概要集 Ⅶ. 協賛・後援・協力団体紹介",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_158/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "機械工学"
+  },
+  {
+    "title": "バーチャル学会2026発表概要集 Ⅷ. 運営協力、Ⅸ. 運営委員紹介",
+    "url": "https://www.jstage.jst.go.jp/article/vconf/2026/0/2026_160/_article/-char/ja",
+    "journal": "J-STAGE掲載論文",
+    "category": "電気電子工学"
+  },
+  {
+    "title": "「パワーレーザーDX：デジタルパワーレーザーの実現に向けた 研究・開発の進展」特集号によせて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/7/53_334/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "情報科学"
+  },
+  {
+    "title": "大型パワーレーザー装置の維持・管理・運用の 遠隔化と自動化・デジタル化",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/7/53_336/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "環境学"
+  },
+  {
+    "title": "超高強度J-KAREN-P レーザーシステムと利用研究におけるデジタル化",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/7/53_342/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "学際科学"
+  },
+  {
+    "title": "SACLA のパワーレーザー利用基盤におけるデジタル化",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/7/53_347/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "哲学・宗教"
+  },
+  {
+    "title": "レーザー加工のサイバーフィジカルシステム構築を目指す TACMI レーザー加工プラットフォームの取組",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/7/53_352/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "文学・言語学・芸術学"
+  },
+  {
+    "title": "京大化研高強度レーザー施設の遠隔制御・監視システム",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/7/53_357/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "人類学・史学・地理学"
+  },
+  {
+    "title": "科学技術振興機構（JST）における研究成果の オープン化に向けた取り組み",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/7/53_362/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "法学・政治学"
+  },
+  {
+    "title": "LFEX レーザーでのサイラトロン異常予測に向けた 深層学習モデル構築",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/7/53_367/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "経済学・経営学"
+  },
+  {
+    "title": "「ブリルアン散乱を利用したセンシング技術とその応用」特集号によせて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/6/53_277/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "社会学"
+  },
+  {
+    "title": "ブリルアン振動法を用いた誘電体バルク・薄膜材料の音響特性評価",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/6/53_278/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "心理学・教育学"
+  },
+  {
+    "title": "入力角度スキャン型ブリルアン振動法による歪み分布イメージング",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/6/53_283/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "数学"
+  },
+  {
+    "title": "分散コヒーレントブリルアン散乱分光法と そのバイオイメージングへの応用",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/6/53_288/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "物理学"
+  },
+  {
+    "title": "光ファイバ中のブリルアン散乱とその分布型センシングへの応用",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/6/53_293/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "化学"
+  },
+  {
+    "title": "ブリルアン散乱分光法の結晶物性評価への応用",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/6/53_298/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "地球科学・天文学"
+  },
+  {
+    "title": "ブリルアン顕微鏡による生体力学特性評価",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/6/53_304/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "生物学・生命科学・基礎医学"
+  },
+  {
+    "title": "女性墓誌銘の用語の特徴と書風に関する研究 北魏を起点とする銘文伝承の解明を中心として",
+    "url": "https://www.jstage.jst.go.jp/article/calligraphicstudies/2023/16/2023_5/_article/-char/ja",
+    "journal": "大学書道研究",
+    "category": "農学・食品科学"
+  },
+  {
+    "title": "アク・ベシム遺跡およびその近隣出土漢文資料に関する考察 中国史上最西端の文字と文化",
+    "url": "https://www.jstage.jst.go.jp/article/calligraphicstudies/2023/16/2023_17/_article/-char/ja",
+    "journal": "大学書道研究",
+    "category": "一般医学・社会医学・看護学"
+  },
+  {
+    "title": "手指運動解析による書道史研究の試み 筆管の回転を基調とする運筆の想定を通じて",
+    "url": "https://www.jstage.jst.go.jp/article/calligraphicstudies/2023/16/2023_29/_article/-char/ja",
+    "journal": "大学書道研究",
+    "category": "臨床医学"
+  },
+  {
+    "title": "大西見山の収蔵活動と日本への碑帖流入の実態",
+    "url": "https://www.jstage.jst.go.jp/article/calligraphicstudies/2023/16/2023_41/_article/-char/ja",
+    "journal": "大学書道研究",
+    "category": "歯学"
+  },
+  {
+    "title": "漢字本来の意味を探る 文字字源を探求するための民俗学的方法",
+    "url": "https://www.jstage.jst.go.jp/article/calligraphicstudies/2024/17/2024_5/_article/-char/ja",
+    "journal": "大学書道研究",
+    "category": "薬学"
+  },
+  {
+    "title": "近世の学書における「撥鐙法」の受容と展開",
+    "url": "https://www.jstage.jst.go.jp/article/calligraphicstudies/2024/17/2024_17/_article/-char/ja",
+    "journal": "大学書道研究",
+    "category": "一般工学・総合工学"
+  },
+  {
+    "title": "江戸の祭礼幟と書家",
+    "url": "https://www.jstage.jst.go.jp/article/calligraphicstudies/2024/17/2024_29/_article/-char/ja",
+    "journal": "大学書道研究",
+    "category": "ナノ・材料科学"
+  },
+  {
+    "title": "金印「漢委奴国王」の釈読について",
+    "url": "https://www.jstage.jst.go.jp/article/calligraphicstudies/2024/17/2024_41/_article/-char/ja",
+    "journal": "大学書道研究",
+    "category": "建築学・土木工学"
+  },
+  {
+    "title": "柳公権「心正則筆正」論の展開 宋代の解釈を中心に",
+    "url": "https://www.jstage.jst.go.jp/article/calligraphicstudies/2024/17/2024_51/_article/-char/ja",
+    "journal": "大学書道研究",
+    "category": "機械工学"
+  },
+  {
+    "title": "エンテロトキシンＣ産生菌によるTSS様症状を呈した小児熱傷の１例",
+    "url": "https://www.jstage.jst.go.jp/article/jjpnprs/46/11/46_573/_article/-char/ja",
+    "journal": "日本形成外科学会会誌",
+    "category": "電気電子工学"
+  },
+  {
+    "title": "内側趾を切除した中足骨型軸後性多趾症２例の検討",
+    "url": "https://www.jstage.jst.go.jp/article/jjpnprs/46/11/46_581/_article/-char/ja",
+    "journal": "日本形成外科学会会誌",
+    "category": "情報科学"
+  },
+  {
+    "title": "頚部結核性リンパ節炎と診断された皮下腫瘍の１例",
+    "url": "https://www.jstage.jst.go.jp/article/jjpnprs/46/11/46_587/_article/-char/ja",
+    "journal": "日本形成外科学会会誌",
+    "category": "環境学"
+  },
+  {
+    "title": "手指のマムシ咬傷に対し抗毒素血清を投与したが急速な腫脹をきたし減張切開により救指し得た１例",
+    "url": "https://www.jstage.jst.go.jp/article/jjpnprs/46/11/46_593/_article/-char/ja",
+    "journal": "日本形成外科学会会誌",
+    "category": "学際科学"
+  },
+  {
+    "title": "クマ外傷後に発症した皮膚Mycobacterium abscessus感染症の１例",
+    "url": "https://www.jstage.jst.go.jp/article/jjpnprs/46/11/46_600/_article/-char/ja",
+    "journal": "日本形成外科学会会誌",
+    "category": "哲学・宗教"
+  },
+  {
+    "title": "大腿に発生し神経鞘腫を疑った血管線維腫（angiofibroma of soft tissue）の１例",
+    "url": "https://www.jstage.jst.go.jp/article/jjpnprs/46/11/46_607/_article/-char/ja",
+    "journal": "日本形成外科学会会誌",
+    "category": "文学・言語学・芸術学"
+  },
+  {
+    "title": "信州形成外科学会第91回例会",
+    "url": "https://www.jstage.jst.go.jp/article/jjpnprs/46/11/46_613/_article/-char/ja",
+    "journal": "日本形成外科学会会誌",
+    "category": "人類学・史学・地理学"
+  },
+  {
+    "title": "第128回九州・沖縄形成外科学会学術集会",
+    "url": "https://www.jstage.jst.go.jp/article/jjpnprs/46/11/46_615/_article/-char/ja",
+    "journal": "日本形成外科学会会誌",
+    "category": "法学・政治学"
+  },
+  {
+    "title": "窓際の主任者から",
+    "url": "https://www.jstage.jst.go.jp/article/jjrsm/25/2/25_67/_article/-char/ja",
+    "journal": "日本放射線安全管理学会誌",
+    "category": "経済学・経営学"
+  },
+  {
+    "title": "役員挨拶",
+    "url": "https://www.jstage.jst.go.jp/article/jjrsm/25/2/25_68/_article/-char/ja",
+    "journal": "日本放射線安全管理学会誌",
+    "category": "社会学"
+  },
+  {
+    "title": "原子力災害からの回復時の被災住民との放射線をめぐるコミュニケーションのあり方：初期から回復時における福島での実践例",
+    "url": "https://www.jstage.jst.go.jp/article/jjrsm/25/2/25_79/_article/-char/ja",
+    "journal": "日本放射線安全管理学会誌",
+    "category": "心理学・教育学"
+  },
+  {
+    "title": "国際原子力科学オリンピック（INSO）日本代表選手の選考と育成の理念と方針―第2回マレーシア大会編―",
+    "url": "https://www.jstage.jst.go.jp/article/jjrsm/25/2/25_86/_article/-char/ja",
+    "journal": "日本放射線安全管理学会誌",
+    "category": "数学"
+  },
+  {
+    "title": "JRSM 6月シンポジウム",
+    "url": "https://www.jstage.jst.go.jp/article/jjrsm/25/2/25_91/_article/-char/ja",
+    "journal": "日本放射線安全管理学会誌",
+    "category": "物理学"
+  },
+  {
+    "title": "ロックインサーモグラフィ式レーザー周期加熱法による厚さ方向熱拡散率分布測定法の確立 ―表面加熱･表面検知法の適用―",
+    "url": "https://www.jstage.jst.go.jp/article/jjtp/39/1/39_11/_article/-char/ja",
+    "journal": "熱物性",
+    "category": "化学"
+  },
+  {
+    "title": "高温融体のXAFS測定法の開発 －手法開発とイットリア安定化ジルコニア融体の測定－",
+    "url": "https://www.jstage.jst.go.jp/article/jjtp/39/2/39_62/_article/-char/ja",
+    "journal": "熱物性",
+    "category": "地球科学・天文学"
+  },
+  {
+    "title": "潜熱蓄熱材としてのマンニトール－水混合物質の熱物性値測定",
+    "url": "https://www.jstage.jst.go.jp/article/jjtp/39/2/39_69/_article/-char/ja",
+    "journal": "熱物性",
+    "category": "生物学・生命科学・基礎医学"
+  },
+  {
+    "title": "土砂災害による屋内流入堆積泥を吸引するための加水量推定を目的とする飽和泥の流動降伏限界評価",
+    "url": "https://www.jstage.jst.go.jp/article/jjtp/39/3/39_98/_article/-char/ja",
+    "journal": "熱物性",
+    "category": "農学・食品科学"
+  },
+  {
+    "title": "高分子収着剤不織布の収着反応が透湿性に及ぼす影響",
+    "url": "https://www.jstage.jst.go.jp/article/jjtp/39/4/39_126/_article/-char/ja",
+    "journal": "熱物性",
+    "category": "一般医学・社会医学・看護学"
+  },
+  {
+    "title": "光誘起誘電泳動を用いたMEMS拡散センサーによるpL液滴内分散ナノ試料の測定",
+    "url": "https://www.jstage.jst.go.jp/article/jjtp/39/4/39_135/_article/-char/ja",
+    "journal": "熱物性",
+    "category": "臨床医学"
+  },
+  {
+    "title": "Analytical Axisymmetric Elastoplastic Modeling of a Single-Fiber Composite",
+    "url": "https://www.jstage.jst.go.jp/article/jscm/52/5/52_141/_article/-char/ja",
+    "journal": "Journal of the Japan Society for Composite Materials",
+    "category": "歯学"
+  },
+  {
+    "title": "Failure Design of Directly Bonded Single-Lap Joints between Grooved Steel Plates and Unidirectional Carbon Fiber-Reinforced Plastic",
+    "url": "https://www.jstage.jst.go.jp/article/jscm/52/5/52_153/_article/-char/ja",
+    "journal": "Journal of the Japan Society for Composite Materials",
+    "category": "薬学"
+  },
+  {
+    "title": "「トポロジカルフォトニック結晶：原理と応用」特集号によせて",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/5/53_216/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "一般工学・総合工学"
+  },
+  {
+    "title": "トポロジカルフォトニクスとは何か",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/5/53_218/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "ナノ・材料科学"
+  },
+  {
+    "title": "トポロジカルエッジ状態を用いた1 × 2 光スプリッタ",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/5/53_225/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "建築学・土木工学"
+  },
+  {
+    "title": "ナノフォトニック構造における光トポロジカルエッジ状態",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/5/53_231/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "機械工学"
+  },
+  {
+    "title": "バレー分極したプラズモニックエッジモードの カソードルミネセンス計測",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/5/53_236/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "電気電子工学"
+  },
+  {
+    "title": "三次元フォトニック結晶における高次トポロジカル状態",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/5/53_241/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "情報科学"
+  },
+  {
+    "title": "人工系でのトポロジカル音波とエッジ状態",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/5/53_246/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "環境学"
+  },
+  {
+    "title": "フェムト秒レーザー加工によるフッ化物ファイバへの マイクロ流路の構造化と中赤外分光計測",
+    "url": "https://www.jstage.jst.go.jp/article/lsj/53/5/53_251/_article/-char/ja",
+    "journal": "レーザー研究",
+    "category": "学際科学"
   },
   {
     "title": "Enhancement of Image Formation in Platinum/Palladium Prints Using Poly (N-vinyl-2-pyrrolidone)-Protected Pt/Pd Bimetallic Colloids",
     "url": "https://www.jstage.jst.go.jp/article/ephotogrst/36/1/36_1/_article/-char/ja",
     "journal": "Bulletin of the Society of Photography and Imaging of Japan",
-    "category": "薬学"
-  },
-  {
-    "title": "未来へ繋ぐカンボジアの小児がん医療：ジャパンハート7年間の挑戦と協働",
-    "url": "https://www.jstage.jst.go.jp/article/jspho/63/5/63_275/_article/-char/ja",
-    "journal": "日本小児血液・がん学会雑誌",
-    "category": "一般工学・総合工学"
-  },
-  {
-    "title": "小児・AYA世代におけるSMARCB1発現欠失腫瘍とキナーゼ異常を伴う紡錘形細胞腫瘍の病理学的・分子遺伝学的特徴",
-    "url": "https://www.jstage.jst.go.jp/article/jspho/63/5/63_278/_article/-char/ja",
-    "journal": "日本小児血液・がん学会雑誌",
-    "category": "ナノ・材料科学"
-  },
-  {
-    "title": "NF1関連腫瘍：叢状神経線維腫―悪性末梢神経鞘腫瘍を中心に",
-    "url": "https://www.jstage.jst.go.jp/article/jspho/63/5/63_282/_article/-char/ja",
-    "journal": "日本小児血液・がん学会雑誌",
-    "category": "建築学・土木工学"
-  },
-  {
-    "title": "日本におけるダウン症候群関連骨髄性白血病（ML-DS）臨床の現状と将来展望 ―分子病態・リスク層別化・アザシチジン導入の意義―",
-    "url": "https://www.jstage.jst.go.jp/article/jspho/63/5/63_287/_article/-char/ja",
-    "journal": "日本小児血液・がん学会雑誌",
-    "category": "機械工学"
-  },
-  {
-    "title": "小児慢性骨髄性白血病の治療",
-    "url": "https://www.jstage.jst.go.jp/article/jspho/63/5/63_296/_article/-char/ja",
-    "journal": "日本小児血液・がん学会雑誌",
-    "category": "電気電子工学"
-  },
-  {
-    "title": "小児の中心静脈カテーテル関連血流感染症に対するエタノール含有抗菌薬ロック療法の後方視的検討",
-    "url": "https://www.jstage.jst.go.jp/article/jspho/63/5/63_305/_article/-char/ja",
-    "journal": "日本小児血液・がん学会雑誌",
-    "category": "情報科学"
-  },
-  {
-    "title": "小児のSDH欠損胃GISTの一例：症例報告",
-    "url": "https://www.jstage.jst.go.jp/article/jspho/63/5/63_311/_article/-char/ja",
-    "journal": "日本小児血液・がん学会雑誌",
-    "category": "環境学"
-  },
-  {
-    "title": "HbE/重症型βサラセミアによる難治性鉄過剰症に対するデフェロキサミン在宅持続皮下投与の有用性",
-    "url": "https://www.jstage.jst.go.jp/article/jspho/63/5/63_317/_article/-char/ja",
-    "journal": "日本小児血液・がん学会雑誌",
-    "category": "学際科学"
-  },
-  {
-    "title": "論文審査にご協力いただいた方々",
-    "url": "https://www.jstage.jst.go.jp/article/jspho/63/5/63_322/_article/-char/ja",
-    "journal": "日本小児血液・がん学会雑誌",
     "category": "哲学・宗教"
   },
   {
-    "title": "減圧障害の診断と治療～内耳型減圧症/脳型減圧症～",
-    "url": "https://www.jstage.jst.go.jp/article/jsne/31/2/31_46/_article/-char/ja",
-    "journal": "NEUROSURGICAL EMERGENCY",
+    "title": "鳥羽法皇の信仰 ― 立太子 (AD1103年 )から崩御 (AD1156年 )迄の 53年間の信仰の解析 ―",
+    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_1/_article/-char/ja",
+    "journal": "富士学研究",
     "category": "文学・言語学・芸術学"
   },
   {
-    "title": "脳神経外科救急における頚椎・頚髄損傷の臨床的特徴と診療上の留意点",
-    "url": "https://www.jstage.jst.go.jp/article/jsne/31/2/31_51/_article/-char/ja",
-    "journal": "NEUROSURGICAL EMERGENCY",
+    "title": "静岡県における総合型地域スポーツクラブの育成状況とその特性",
+    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_23/_article/-char/ja",
+    "journal": "富士学研究",
     "category": "人類学・史学・地理学"
   },
   {
-    "title": "急性腹症として加療を受けた骨粗鬆性胸椎圧迫骨折の１例",
-    "url": "https://www.jstage.jst.go.jp/article/jsne/31/2/31_57/_article/-char/ja",
-    "journal": "NEUROSURGICAL EMERGENCY",
+    "title": "Distribution of Pleioblastus simonii (Carrière) Nakai and its growth characteristics along Kano River",
+    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_31/_article/-char/ja",
+    "journal": "JOURNAL OF FUJIOLOGY",
     "category": "法学・政治学"
   },
   {
-    "title": "破裂脳底動脈血豆状動脈瘤に対して亜急性期にフローダイバーター留置術を施行した１例",
-    "url": "https://www.jstage.jst.go.jp/article/jsne/31/2/31_62/_article/-char/ja",
-    "journal": "NEUROSURGICAL EMERGENCY",
+    "title": "Flora of Mt. Suyama in Kosai city, Shizuoka Prefecture",
+    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_35/_article/-char/ja",
+    "journal": "JOURNAL OF FUJIOLOGY",
     "category": "経済学・経営学"
   },
   {
-    "title": "真の破裂瘤が遅発性に顕在化したくも膜下出血の１例",
-    "url": "https://www.jstage.jst.go.jp/article/jsne/31/2/31_68/_article/-char/ja",
-    "journal": "NEUROSURGICAL EMERGENCY",
+    "title": "Flora of 'Waru-sawa and Januke-sawa' in the upper Oi River",
+    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_45/_article/-char/ja",
+    "journal": "JOURNAL OF FUJIOLOGY",
     "category": "社会学"
   },
   {
-    "title": "脳損傷障害認定における再認定要請例の状況と課題",
-    "url": "https://www.jstage.jst.go.jp/article/jsne/31/2/31_74/_article/-char/ja",
-    "journal": "NEUROSURGICAL EMERGENCY",
+    "title": "水と地形と森林と共に60年",
+    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_56/_article/-char/ja",
+    "journal": "富士学研究",
     "category": "心理学・教育学"
   },
   {
-    "title": "右側大動脈弓と左鎖骨下動脈起始部異常合併を伴う急性期脳梗塞に対し機械的血栓回収術が奏功した１例",
-    "url": "https://www.jstage.jst.go.jp/article/jsne/31/2/31_79/_article/-char/ja",
-    "journal": "NEUROSURGICAL EMERGENCY",
+    "title": "― コロナ禍における進化と継続 ―",
+    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_60/_article/-char/ja",
+    "journal": "富士学研究",
     "category": "数学"
   },
   {
-    "title": "脳神経外科救急領域における補完治療としての漢方薬の検証",
-    "url": "https://www.jstage.jst.go.jp/article/jsne/31/2/31_87/_article/-char/ja",
-    "journal": "NEUROSURGICAL EMERGENCY",
+    "title": "活力アップへアクセス良好！小山町の町勢要覧",
+    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_63/_article/-char/ja",
+    "journal": "富士学研究",
     "category": "物理学"
   },
   {
-    "title": "データマネタイゼーションにおけるガバナンスの局面転換 — 買収防衛策の構造に学ぶ「データのレブロン局面」",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DC-004/2026_01/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
+    "title": "変わりゆく富士山の森",
+    "url": "https://www.jstage.jst.go.jp/article/fujisan/19/2/19_67/_article/-char/ja",
+    "journal": "富士学研究",
     "category": "化学"
-  },
-  {
-    "title": "データ共有の開始をめぐる構造的課題に関する検討 —基盤設計と共有単位の選択の観点から—",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DC-004/2026_02/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "地球科学・天文学"
-  },
-  {
-    "title": "セマンティックツインによるエージェントハーネスの誘導：重要な意味的シグナルからガバナンスに基づく行動へ",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DC-004/2026_03/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "生物学・生命科学・基礎医学"
-  },
-  {
-    "title": "マルチビュー融合型データセット推薦の関連性と下流タスクにおける有用性評価",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DC-004/2026_04/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "農学・食品科学"
-  },
-  {
-    "title": "機械学習ベンチマークログを用いたデータの再文脈化とその動態の探索",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DC-004/2026_05/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "一般医学・社会医学・看護学"
-  },
-  {
-    "title": "社会シミュレーション分野を事例としたデータ活用方式分類の試み",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DC-004/2026_06/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "臨床医学"
-  },
-  {
-    "title": "Toward an Internet of Experiences: Benefits, Risks, and Open Questions",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/AGI-034/2026_01/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "歯学"
-  },
-  {
-    "title": "超知能の目的とＡＧＩ認証",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/AGI-034/2026_02/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "薬学"
-  },
-  {
-    "title": "大規模言語モデルと空間グラフニューラルネットワークを用いたドローン画像内の空間関係に基づく対象物選択",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/AGI-034/2026_03/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "一般工学・総合工学"
-  },
-  {
-    "title": "構造経路から逆算する理解の定義：知識伝達の三経路と人間・機械の共有理解",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/AGI-034/2026_04/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "ナノ・材料科学"
-  },
-  {
-    "title": "人工知能の自律的自我について－人間と共存できるAIの構想－",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/AGI-034/2026_05/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "建築学・土木工学"
-  },
-  {
-    "title": "自己検索索引構築に向けて（Extended Abstract）",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/AGI-034/2026_06/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "機械工学"
-  },
-  {
-    "title": "EEG-EMG融合後性能を考慮した強化学習によるEEGチャンネル選択最適化マルチモーダルBCIへの応用",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/AGI-034/2026_07/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "電気電子工学"
-  },
-  {
-    "title": "自律型AIエージェントの実行制御における個別承認・自動審査・実行制限の役割と限界",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/AGI-034/2026_08/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "情報科学"
-  },
-  {
-    "title": "交通網?配電系統連成シミュレータのデジタルツイン化に向けた大規模シナリオ並列強化学習による動的EV充電料金の最適化",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_01/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "環境学"
-  },
-  {
-    "title": "Reinforcement Learning-Based Signal Control and Dynamic Vehicle Routing for Cooperative Traffic Management",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_02/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "学際科学"
-  },
-  {
-    "title": "住宅市場エージェントベースモデルの空間拡張：東京23区と周辺3市を対象とした多市場モデルの構築",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_03/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "哲学・宗教"
-  },
-  {
-    "title": "HEMSデータを用いたエコキュート使用時間のシフト手法",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_04/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "文学・言語学・芸術学"
-  },
-  {
-    "title": "季節要因を考慮した月次P2P型企業間人材シェアリングの評価",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_05/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "人類学・史学・地理学"
-  },
-  {
-    "title": "ウィシャート事前分布を用いたGPS滞在地点データの制約つき変分ベイズクラスタリング",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_06/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "法学・政治学"
-  },
-  {
-    "title": "安静時・歩行時データを基準とした2点個人較正による未知ユーザーの活動認識",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_07/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "経済学・経営学"
-  },
-  {
-    "title": "大規模言語モデルによる表データとクエリの関連性判定に向けた入力設計手法の提案",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_08/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "社会学"
-  },
-  {
-    "title": "仮想ペルソナを用いたLLMエージェントによるキャリア意思決定過程のシミュレーション手法",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_09/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "心理学・教育学"
-  },
-  {
-    "title": "LLM群の出力多様性における協調目的と可視性の交互作用",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_10/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "数学"
-  },
-  {
-    "title": "生成AIによる浸水避難シナリオ作成に向けた基礎的検討",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_11/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "物理学"
-  },
-  {
-    "title": "AI便乗サービスにおける料金設定に基づくプレミアプラン利用率調整手法",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_12/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "化学"
-  },
-  {
-    "title": "AI技術の基盤化におけるオープンデータと標準化についてのエージェントベースモデルの提案",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_13/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "地球科学・天文学"
-  },
-  {
-    "title": "異種知性間の動的共通プロトコルと軌道形成 — 関係性の現成を通じた継続的更新アーキテクチャの提案 —",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_14/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "生物学・生命科学・基礎医学"
-  },
-  {
-    "title": "フューチャー・デザインと人工知能論",
-    "url": "https://www.jstage.jst.go.jp/article/jsaisigtwo/2026/DOCSAI-001/2026_15/_article/-char/ja",
-    "journal": "人工知能学会第二種研究会資料",
-    "category": "農学・食品科学"
-  },
-  {
-    "title": "来たれ、協同組合の学び舎へ",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_4/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "一般医学・社会医学・看護学"
-  },
-  {
-    "title": "協同労働運動の到達点 －労働者協同組合法施行４年を迎えて－",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_10/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "臨床医学"
-  },
-  {
-    "title": "労働者協同組合法施行４年 さらなる設立の促進と持続可能な運営に向けて",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_15/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "歯学"
-  },
-  {
-    "title": "労働者協同組合の広がりと今後の政策",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_21/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "薬学"
-  },
-  {
-    "title": "市民協働の新たな選択肢としての労働者協同組合",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_28/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "一般工学・総合工学"
-  },
-  {
-    "title": "広島市協同労働支援センターの取り組み",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_32/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "ナノ・材料科学"
-  },
-  {
-    "title": "労働者協同組合の事業構成・出資と存続の状況 －法施行後４年間の登記事項に基づく分析",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_37/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "建築学・土木工学"
-  },
-  {
-    "title": "違うままで、ともに働くということ －「森のとうふ屋さんの手づくり菓子工房」にみる協同労働の現在地－",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_48/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "機械工学"
-  },
-  {
-    "title": "経営学から考える労働者協同組合の可能性",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_57/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "電気電子工学"
-  },
-  {
-    "title": "海浜あみだ湯労働者協同組合 －「ただいま」と「おかえり」を温める",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_65/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "情報科学"
-  },
-  {
-    "title": "そば処淡竹労働者協同組合 －「十割そばとおふくろの味」を次の世代へ",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_71/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "環境学"
-  },
-  {
-    "title": "地域に仕事を、まちにお金を －ヤマコープが描く「みんなで起業する」未来",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_77/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "学際科学"
-  },
-  {
-    "title": "コミュニティ通訳者による「自ら仕事を創り出す」新たな実践 －CooperAtiva Tsuyaku労働者協同組合の設立－",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_83/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "哲学・宗教"
-  },
-  {
-    "title": "海と共に歩み、生きていくこと",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_89/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "文学・言語学・芸術学"
-  },
-  {
-    "title": "地域の食を次の世代へつなぐ働く場づくり",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_94/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "人類学・史学・地理学"
-  },
-  {
-    "title": "地域の人事課題に、全国の知見で立ち向かう。 副業×フルリモートの協同労働がつなぐ、新しい実務支援の実践",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_98/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "法学・政治学"
-  },
-  {
-    "title": "「おせっかい」を「仕事」に！ 〜地域の未来づくりに挑む やなまるっと労働者協同組合〜",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_106/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "経済学・経営学"
-  },
-  {
-    "title": "農と食をつなぎ地域に関わる人を増やす",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_112/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "社会学"
-  },
-  {
-    "title": "伝統芸能の「継承」と「協同」が生み出す新しい地域労働 －労働者協同組合 鳳川伎連の挑戦と岐阜伎藝學院の未来－",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_117/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "心理学・教育学"
-  },
-  {
-    "title": "摩耶山を楽しみながら次の世代へつなぐ －摩耶山再生ワーカーズコープの取り組み－",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_123/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "数学"
-  },
-  {
-    "title": "シニア世代が仕事を通じて、まちをつくる、未来をつくる －労働者協同組合シニアワーカーズコープ矢板設立－",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_129/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "物理学"
-  },
-  {
-    "title": "地域のスキマを埋めながら働く",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_138/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "化学"
-  },
-  {
-    "title": "センター事業団の新たな仕事おこしの段階へ 協同労働による「仕事おこし講座」からシニアワーカーズ、「みんなのおうち」づくりへ",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_143/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "地球科学・天文学"
-  },
-  {
-    "title": "協同総研総会記念講演会報告 コミュニティデザインとしての「面識経済」 －持続可能な地域づくりを展望する 講師：山崎 亮",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_153/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "生物学・生命科学・基礎医学"
-  },
-  {
-    "title": "第41回共同連全国大会 in 宮城の報告",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_164/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "農学・食品科学"
-  },
-  {
-    "title": "トランプ大統領の脅威とグリーンランドの先住民族の居住福祉・社会連帯・協同組合",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_170/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "一般医学・社会医学・看護学"
-  },
-  {
-    "title": "労働者協同組合ごまのたねレポート 新規事業を契機に、協同労働の運営上の課題が顕在化 「リーダー」と「マネージャー」の議論 齋藤 紀美子（労働者協同組合ごまのたね代表理事）・中山 綾子（労働者協同組合ごまのたね／白根北児童館館長）・笹川 則子（労働者協同組合ごまのたね／白根南児童館館長） 小林 陽子（労働者協同組合ごまのたね／白根南児童館非常勤職員）インタビュー",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_179/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "臨床医学"
-  },
-  {
-    "title": "沖縄共同売店の原点 －奥共同店の現状とそれが意味するもの",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_199/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "歯学"
-  },
-  {
-    "title": "自分たちの仕事が地域や社会の課題と結びつく －新人事プロジェクト始動－",
-    "url": "https://www.jstage.jst.go.jp/article/journaljicr/2026/397/2026_211/_article/-char/ja",
-    "journal": "協同の発見",
-    "category": "薬学"
-  },
-  {
-    "title": "巻頭言",
-    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_1/_article/-char/ja",
-    "journal": "生産管理",
-    "category": "一般工学・総合工学"
-  },
-  {
-    "title": "目次",
-    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_3/_article/-char/ja",
-    "journal": "生産管理",
-    "category": "ナノ・材料科学"
-  },
-  {
-    "title": "ホワイトカラー業務における問題解決手法に求められる要件の考察 －問題解決手法の活用状況と意識調査の分析を通じて－",
-    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_5/_article/-char/ja",
-    "journal": "生産管理",
-    "category": "建築学・土木工学"
-  },
-  {
-    "title": "DXスキル成熟度可視化によるDX推進支援フレームワーク構築の経緯と展望",
-    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_15/_article/-char/ja",
-    "journal": "生産管理",
-    "category": "機械工学"
-  },
-  {
-    "title": "IKEAのローコスト戦略と日本市場展開の進化 ―広島県府中町への常設新店舗の戦略的位置付けを中心とした考察―",
-    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_21/_article/-char/ja",
-    "journal": "生産管理",
-    "category": "電気電子工学"
-  },
-  {
-    "title": "データサイエンスを活用したマーケティング予測と大学教育への応用 ― 退会予測を事例としたPBL形式の学習プログラムの開発と課題解決の試み ―",
-    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_27/_article/-char/ja",
-    "journal": "生産管理",
-    "category": "情報科学"
-  },
-  {
-    "title": "健康経営に向けた人的資源の身体的活力形成に関する検証 ―若年成人における運動習慣の変容と体組成・身体機能の比較―",
-    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_33/_article/-char/ja",
-    "journal": "生産管理",
-    "category": "環境学"
-  },
-  {
-    "title": "AI（人工知能）からの構造的遅れ ―多方面のリスク発生―",
-    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_39/_article/-char/ja",
-    "journal": "生産管理",
-    "category": "学際科学"
-  },
-  {
-    "title": "奥付",
-    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_45/_article/-char/ja",
-    "journal": "生産管理",
-    "category": "哲学・宗教"
-  },
-  {
-    "title": "寒冷地の大規模病院に導入した排熱回収システムの省エネルギー性能に関する研究 第2報−地域区分5に立地する病院における排熱回収システムの適用可能性と省エネルギー効果のシミュレーション評価",
-    "url": "https://www.jstage.jst.go.jp/article/shase/51/346/51_1/_article/-char/ja",
-    "journal": "空気調和・衛生工学会 論文集",
-    "category": "文学・言語学・芸術学"
-  },
-  {
-    "title": "建物エネルギー消費データにおける瞬時外れ値検出のしきい値設定の検討",
-    "url": "https://www.jstage.jst.go.jp/article/shase/51/346/51_9/_article/-char/ja",
-    "journal": "空気調和・衛生工学会 論文集",
-    "category": "人類学・史学・地理学"
-  },
-  {
-    "title": "スマートモノづくりの展望",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_857/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "法学・政治学"
-  },
-  {
-    "title": "デジタル・エンジニアリング潮流におけるMBSE",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_862/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "経済学・経営学"
-  },
-  {
-    "title": "設計情報を活用した切削加工の工程設計を支援するNCデータ補正技術",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_867/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "社会学"
-  },
-  {
-    "title": "加工プロセスの知能化に向けた状態監視と制御 ―サーボ情報による力推定からレーザによる温度分布制御まで―",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_872/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "心理学・教育学"
-  },
-  {
-    "title": "オートメーションラボの構築と共同利用への展開",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_876/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "数学"
-  },
-  {
-    "title": "モノづくりの意思決定を支援するライフサイクルエンジニアリング",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_880/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "物理学"
-  },
-  {
-    "title": "第3回 大学教員生活",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_892/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "化学"
-  },
-  {
-    "title": "現場力とデータが拓く機械加工の未来",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_853/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "地球科学・天文学"
-  },
-  {
-    "title": "はじめての真空引きと真空計測",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_885/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "生物学・生命科学・基礎医学"
-  },
-  {
-    "title": "デジタル技術で拓くグリーンマニュファクチャリング",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_890/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "農学・食品科学"
-  },
-  {
-    "title": "2026年度（第22回）精密工学会賞受賞業績の紹介",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_MA12_1/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "一般医学・社会医学・看護学"
-  },
-  {
-    "title": "2026年度（第46回）精密工学会技術賞受賞業績の紹介",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_MA12_3/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "臨床医学"
-  },
-  {
-    "title": "2026年度（第22回）精密工学会技術奨励賞受賞業績の紹介",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_MA12_4/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "歯学"
-  },
-  {
-    "title": "2026年度精密工学会ものづくり賞（第10回）受賞企業等の紹介",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_MA12_5/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "薬学"
-  },
-  {
-    "title": "会報：2026年度精密工学会秋季大会関連事業「新技術講演会―ものづくり賞受賞講演―」実施報告",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_897/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "一般工学・総合工学"
-  },
-  {
-    "title": "アフィリエイト通信",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_893/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "ナノ・材料科学"
-  },
-  {
-    "title": "賛助会員名簿",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_898/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "建築学・土木工学"
-  },
-  {
-    "title": "会告",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_K12_1/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "機械工学"
-  },
-  {
-    "title": "編集後記",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_K12_7/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "電気電子工学"
-  },
-  {
-    "title": "LLMとVLMを用いたクエリ提案による映像検索支援",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_900/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "情報科学"
-  },
-  {
-    "title": "拡散モデルの推論時制御による色違い製品の欠陥画像生成",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_908/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "環境学"
-  },
-  {
-    "title": "監視映像における視覚言語モデルを用いたドメインシフトに頑健な暴力検知 ―出力確率分布に基づく大域的・局所的特徴の統合―",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_915/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "学際科学"
-  },
-  {
-    "title": "河川護岸へのゼロショット異常検知の応用",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_924/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "哲学・宗教"
-  },
-  {
-    "title": "時空間統合に基づくスノーボード選手動作の可視化映像生成",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_931/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "文学・言語学・芸術学"
-  },
-  {
-    "title": "車載カメラ画像を入力とした道路標識検出および標識内文字認識を行うリアルタイムシステム",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_940/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "人類学・史学・地理学"
-  },
-  {
-    "title": "PaDiMの特徴量抽出層の最適化によるコーティングドリルの微小および大域欠陥の同時検査",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_949/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "法学・政治学"
-  },
-  {
-    "title": "ガウス混合モデルとInfoBatchを統合したラベルノイズ下の動的サンプル選択",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_955/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "経済学・経営学"
-  },
-  {
-    "title": "深層学習を用いた刃物製品の外観検査",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_962/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "社会学"
-  },
-  {
-    "title": "非線形軌道を辿る可変解像度不均一格子による欠陥候補検出",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_968/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "心理学・教育学"
-  },
-  {
-    "title": "道の駅での実証実験における簡易なカメラ設置による計測ソリューションの検証",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_977/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "数学"
-  },
-  {
-    "title": "車載カメラ画像と疎な3次元点群地図の粗密照合による自車位置推定",
-    "url": "https://www.jstage.jst.go.jp/article/jjspe/92/12/92_985/_article/-char/ja",
-    "journal": "精密工学会誌",
-    "category": "物理学"
-  },
-  {
-    "title": "Robert Stirlingの3つの特許（第1報 1816年の特許）",
-    "url": "https://www.jstage.jst.go.jp/article/jjsde/61/12/61_2025.3057/_article/-char/ja",
-    "journal": "設計工学",
-    "category": "化学"
-  },
-  {
-    "title": "Robert Stirlingの3つの特許（第2報 1827年出願の特許）",
-    "url": "https://www.jstage.jst.go.jp/article/jjsde/61/12/61_2025.3058/_article/-char/ja",
-    "journal": "設計工学",
-    "category": "地球科学・天文学"
-  },
-  {
-    "title": "Robert Stirlingの3つの特許（第3報 1840年出願の特許）",
-    "url": "https://www.jstage.jst.go.jp/article/jjsde/61/12/61_2025.3059/_article/-char/ja",
-    "journal": "設計工学",
-    "category": "生物学・生命科学・基礎医学"
-  },
-  {
-    "title": "安全性を考慮したUAM高密度運航時のコリドー構成および入域方法の検討",
-    "url": "https://www.jstage.jst.go.jp/article/jjsass/74/6/74_74_159/_article/-char/ja",
-    "journal": "日本航空宇宙学会論文集",
-    "category": "農学・食品科学"
-  },
-  {
-    "title": "測角航法の観測性を確保可能なフィードバックバイアス比例航法",
-    "url": "https://www.jstage.jst.go.jp/article/jjsass/74/6/74_74_165/_article/-char/ja",
-    "journal": "日本航空宇宙学会論文集",
-    "category": "一般医学・社会医学・看護学"
-  },
-  {
-    "title": "一般社団法人日本助産学会(第40回)学術集会集録",
-    "url": "https://www.jstage.jst.go.jp/article/jjam/40/Supplement_1/40_S1/_article/-char/ja",
-    "journal": "日本助産学会誌",
-    "category": "臨床医学"
-  },
-  {
-    "title": "災害対応経験・訓練受講の有無が意思決定に与える影響 －令和6年能登半島地震の応援職員の事例－",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_1/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "歯学"
-  },
-  {
-    "title": "水害時の道路橋の洗掘被災予測手法の提案",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_11/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "薬学"
-  },
-  {
-    "title": "兵庫県佐用町におけるドローン測量を用いたDSMとDEMの差分による土砂災害リスクのポテンシャル評価",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_19/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "一般工学・総合工学"
-  },
-  {
-    "title": "被災建築物応急危険度判定結果を利用した住家被害認定調査の効率化手法と課題 −令和６年能登半島地震後の輪島市における実践を通して−",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_27/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "ナノ・材料科学"
-  },
-  {
-    "title": "市民科学とアートを活用した持続的市民防災の実践モデルと支援ツールの開発",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_37/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "建築学・土木工学"
-  },
-  {
-    "title": "サポート詐欺の被害実態と被害者の相談行動",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_45/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "機械工学"
-  },
-  {
-    "title": "一斉帰宅抑制に伴う施設滞在時のトイレ計画に関する研究 ―高層施設を主な対象として—",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_53/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "電気電子工学"
-  },
-  {
-    "title": "令和6年能登半島地震での支援活動から得た教訓に基づく対策の基礎自治体業務への実装に関する課題の分析 —三重県および三重県内市町への調査を通じて—",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_65/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "情報科学"
-  },
-  {
-    "title": "高校生を対象とした防災出前授業における衛星安否確認サービス「Q-ANPI」の活用事例について",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_77/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "環境学"
-  },
-  {
-    "title": "受援自治体職員による総括支援(GADM)の実態解明－令和6年能登半島地震時の輪島市を事例として－",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_85/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "学際科学"
-  },
-  {
-    "title": "深層学習を用いた旧版地図からの土地利用抽出における誤抽出の改善",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_97/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "哲学・宗教"
-  },
-  {
-    "title": "2024年および2025年の南海トラフ地震臨時情報（調査中）発表時にテレビ災害特別番組が伝えていたこと ―在阪局で放送されたアナウンスメント内容と画面構成から—",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_105/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "文学・言語学・芸術学"
-  },
-  {
-    "title": "令和6年能登半島地震における災害対策本部会議資料を構成する要素に関する分析－石川県輪島市の事例－",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_113/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "人類学・史学・地理学"
-  },
-  {
-    "title": "VR/AR上で地震対策シミュレーションができるシステムの開発と身体動作を伴って体験することの効果の評価",
-    "url": "https://www.jstage.jst.go.jp/article/jisss/48/0/48_121/_article/-char/ja",
-    "journal": "地域安全学会論文集",
-    "category": "法学・政治学"
-  },
-  {
-    "title": "From sustainable tourism to regenerative tourism",
-    "url": "https://www.jstage.jst.go.jp/article/jgtr/11/2/11_139/_article/-char/ja",
-    "journal": "Journal of Global Tourism Research",
-    "category": "経済学・経営学"
-  },
-  {
-    "title": "Quantitative workload and turnover intention in yacht tourism The moderating role of demographic and occupational factors",
-    "url": "https://www.jstage.jst.go.jp/article/jgtr/11/2/11_141/_article/-char/ja",
-    "journal": "Journal of Global Tourism Research",
-    "category": "社会学"
-  },
-  {
-    "title": "Navigating Muslim-friendly tourism in Japan A netnographic study of user experiences with halal travel apps",
-    "url": "https://www.jstage.jst.go.jp/article/jgtr/11/2/11_151/_article/-char/ja",
-    "journal": "Journal of Global Tourism Research",
-    "category": "心理学・教育学"
-  },
-  {
-    "title": "Experimental study of factors enhancing users’ sense of presence in VR live performances",
-    "url": "https://www.jstage.jst.go.jp/article/jgtr/11/2/11_165/_article/-char/ja",
-    "journal": "Journal of Global Tourism Research",
-    "category": "数学"
-  },
-  {
-    "title": "Quantitative linguistic analysis of English texts in the Tour Conductor Competency Certification Examination in Japan",
-    "url": "https://www.jstage.jst.go.jp/article/jgtr/11/2/11_173/_article/-char/ja",
-    "journal": "Journal of Global Tourism Research",
-    "category": "物理学"
-  },
-  {
-    "title": "Forecasting airline passenger demand in Türkiye with a LSTM neural network model",
-    "url": "https://www.jstage.jst.go.jp/article/jgtr/11/2/11_183/_article/-char/ja",
-    "journal": "Journal of Global Tourism Research",
-    "category": "化学"
-  },
-  {
-    "title": "Analysis of tourism behavior using GPS data from tourism app users",
-    "url": "https://www.jstage.jst.go.jp/article/jgtr/11/2/11_197/_article/-char/ja",
-    "journal": "Journal of Global Tourism Research",
-    "category": "地球科学・天文学"
-  },
-  {
-    "title": "Contextualizing corporate strategic management principles to break the status quo in Philippine tourism MSMEs",
-    "url": "https://www.jstage.jst.go.jp/article/jgtr/11/2/11_207/_article/-char/ja",
-    "journal": "Journal of Global Tourism Research",
-    "category": "生物学・生命科学・基礎医学"
-  },
-  {
-    "title": "Support, coordination and adaptation Exploring the challenges in tourism infrastructure from the lens of hospitality establishments",
-    "url": "https://www.jstage.jst.go.jp/article/jgtr/11/2/11_213/_article/-char/ja",
-    "journal": "Journal of Global Tourism Research",
-    "category": "農学・食品科学"
-  },
-  {
-    "title": "Methodological Tutorial Series for Epidemiological Studies: Beyond the Hazard Ratio: Causal Inference From Time-to-event Data With Dependent Censoring, Confounding, and Competing Risks",
-    "url": "https://www.jstage.jst.go.jp/article/jea/36/12/36_JE20250662/_article/-char/ja",
-    "journal": "Journal of Epidemiology",
-    "category": "一般医学・社会医学・看護学"
-  },
-  {
-    "title": "Big Data Analyses Using Health Care Records Can Reveal Epidemiologic Features of Kawasaki Disease in Japan: A Study Based on the National Database of Health Insurance Claims",
-    "url": "https://www.jstage.jst.go.jp/article/jea/36/12/36_JE20250490/_article/-char/ja",
-    "journal": "Journal of Epidemiology",
-    "category": "臨床医学"
-  },
-  {
-    "title": "Relative Validity of Nutrient and Food Group Intakes Estimated From the Brief-type Self-administered Dietary History Questionnaire for Japanese Preschool Children Aged 3–6 Years (BDHQ3y)",
-    "url": "https://www.jstage.jst.go.jp/article/jea/36/12/36_JE20250707/_article/-char/ja",
-    "journal": "Journal of Epidemiology",
-    "category": "歯学"
-  },
-  {
-    "title": "Psychological Well-being Mediates the Association Between Physical Frailty and Cognitive Impairment Among Chinese Older Adults",
-    "url": "https://www.jstage.jst.go.jp/article/jea/36/12/36_JE20250670/_article/-char/ja",
-    "journal": "Journal of Epidemiology",
-    "category": "薬学"
-  },
-  {
-    "title": "Updated Trends in Cancer Statistics in Japan: Incidence in 1985–2021 in Selected Prefectures and Mortality in 1979–2023—Beyond the Launch of the National Cancer Registry in 2016",
-    "url": "https://www.jstage.jst.go.jp/article/jea/36/12/36_JE20250559/_article/-char/ja",
-    "journal": "Journal of Epidemiology",
-    "category": "一般工学・総合工学"
-  },
-  {
-    "title": "Acknowledgment of Reviewers",
-    "url": "https://www.jstage.jst.go.jp/article/jea/36/12/36_JE20260610/_article/-char/ja",
-    "journal": "Journal of Epidemiology",
-    "category": "ナノ・材料科学"
-  },
-  {
-    "title": "ネコのユリ中毒",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_6/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "建築学・土木工学"
-  },
-  {
-    "title": "中国製チキン・ジャーキーによるイヌのファンコニー様症候群",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_11/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "機械工学"
-  },
-  {
-    "title": "ぶどう中毒",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_16/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "電気電子工学"
-  },
-  {
-    "title": "腹膜透析",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_19/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "情報科学"
-  },
-  {
-    "title": "血液透析",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_24/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "環境学"
-  },
-  {
-    "title": "ネコの腎移植",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_30/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "学際科学"
-  },
-  {
-    "title": "全身性炎症反応症候群、敗血症と急性腎障",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_35/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "哲学・宗教"
-  },
-  {
-    "title": "イヌおよびネコでの心血管-腎臓軸の疾患：獣医学での合意声明",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_40/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "文学・言語学・芸術学"
-  },
-  {
-    "title": "尿管結石の術前内科管理",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_60/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "人類学・史学・地理学"
-  },
-  {
-    "title": "仮性半陰陽に関連した泌尿生殖器系異常による尿失禁に対し、外科的整復を実施したイヌの1例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_63/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "法学・政治学"
-  },
-  {
-    "title": "尿道膣瘻と診断したイヌの1例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_68/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "経済学・経営学"
-  },
-  {
-    "title": "正常なネコおよび慢性腎臓病のネコでのリン吸着剤としてのスクラルファートの評価",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_74/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "社会学"
-  },
-  {
-    "title": "自然発生性慢性腎臓病のネコでのリスクおよび腎保護因子",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_75/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "心理学・教育学"
-  },
-  {
-    "title": "慢性腎臓病ネコの鉄動態",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/9/1/9_76/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "数学"
-  },
-  {
-    "title": "獣医療におけるEBM",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_6/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "物理学"
-  },
-  {
-    "title": "急性腎障害の治療のエビデンス",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_12/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "化学"
-  },
-  {
-    "title": "慢性腎臓病の治療に関する最近のエビデンス",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_20/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "地球科学・天文学"
-  },
-  {
-    "title": "第8回 日本獣医腎泌尿器学会学術集会パネルディスカッション「腎疾患の治療のエビデンス」総合討論",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_28/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "生物学・生命科学・基礎医学"
-  },
-  {
-    "title": "糸球体疾患が疑われるイヌでの診断的調査に関する合意推奨",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_32/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "農学・食品科学"
-  },
-  {
-    "title": "イヌの糸球体疾患の標準的な治療に関する合意推奨",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_41/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "一般医学・社会医学・看護学"
-  },
-  {
-    "title": "レニン-アンジオテンシン-アルドステロン系を阻害する薬物─ACE阻害薬とAT1受容体拮抗薬の特徴─",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_60/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "臨床医学"
-  },
-  {
-    "title": "尿閉解除のテクニック",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_66/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "歯学"
-  },
-  {
-    "title": "新しい糸球体濾過量の指標であるSDMAの有用性と今後の展望",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_71/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "薬学"
-  },
-  {
-    "title": "活性型ビタミンD外用薬の誤食により急性近位尿細管障害を呈したイヌの1例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_75/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "一般工学・総合工学"
-  },
-  {
-    "title": "Corynebacterium urealyticumによる尿路感染症により高アンモニア血症を来したイヌの1例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_79/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "ナノ・材料科学"
-  },
-  {
-    "title": "慢性腎臓病のネコでの腎機能のバイオマーカーとしての対称型ジメチルアルギニンおよびクレアチニンの血清濃度の比較",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_84/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "建築学・土木工学"
-  },
-  {
-    "title": "健康なネコおよび慢性腎臓病のネコでの収縮期血圧の経時的な変化",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/8/1/8_85/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "機械工学"
-  },
-  {
-    "title": "腎臓へのチューブ造瘻術",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/7/1/7_6/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "電気電子工学"
-  },
-  {
-    "title": "ネコとイヌにおける尿管ステント留置術",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/7/1/7_13/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "情報科学"
-  },
-  {
-    "title": "免疫介在性および非介在性糸球体疾患の病理学鑑別とその意義",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/7/1/7_18/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "環境学"
-  },
-  {
-    "title": "慢性腎疾患時におけるリン・コントロールの重要性",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/7/1/7_25/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "学際科学"
-  },
-  {
-    "title": "ミニチュア・シュナウザーの腎臓にみられた造腎組織遺残",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/7/1/7_36/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "哲学・宗教"
-  },
-  {
-    "title": "腎瘻チューブ設置を行った尿管結石のネコ3症例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/7/1/7_42/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "文学・言語学・芸術学"
-  },
-  {
-    "title": "ネコの良性の尿管閉塞に対する尿管ステント設置の方法と臨床成績：69症例（2006～2010）",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/7/1/7_48/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "人類学・史学・地理学"
-  },
-  {
-    "title": "定期的な評価のために一次診療施設に来院した外見上健康なネコで尿比重に影響する要因",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/7/1/7_50/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "法学・政治学"
-  },
-  {
-    "title": "非高窒素血症である早期の慢性腎臓病（CKD）のネコにおける線維芽細胞増殖因子23（FGF-23）濃度",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/7/1/7_51/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "経済学・経営学"
-  },
-  {
-    "title": "イヌの下部尿路腫瘍の病理学的診断",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/6/1/6_5/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "社会学"
-  },
-  {
-    "title": "診断および内科的治療～イヌの膀胱腫瘍を中心に～",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/6/1/6_12/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "心理学・教育学"
-  },
-  {
-    "title": "イヌ・ネコの下部尿路腫瘍に対する外科的治療",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/6/1/6_18/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "数学"
-  },
-  {
-    "title": "イヌにおける腎機能マーカーとしてのシスタチンC",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/6/1/6_28/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "物理学"
-  },
-  {
-    "title": "長期生存している移行上皮癌のネコの1例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/6/1/6_33/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "化学"
-  },
-  {
-    "title": "イヌおよびネコにおける蛋白尿の評価および管理 2004 ACVIM Consensus statement",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/6/1/6_37/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "地球科学・天文学"
-  },
-  {
-    "title": "イヌおよびネコの全身性高血圧の識別、評価および管理に関するガイドライン",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/6/1/6_47/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "生物学・生命科学・基礎医学"
-  },
-  {
-    "title": "膀胱移行上皮癌のイヌにおけるシスプラチン、フィロコキシブ、シスプラチン/フィロコキシブの無作為試験",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/6/1/6_66/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "農学・食品科学"
-  },
-  {
-    "title": "TCCに続発した尿道閉塞のイヌ19症例に実施した尿道ステント設置の治療成績",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/6/1/6_68/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "一般医学・社会医学・看護学"
-  },
-  {
-    "title": "トロンボエラストグラフィーにより評価された蛋白漏出性腎症のイヌにおける凝固能亢進",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/6/1/6_69/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "臨床医学"
-  },
-  {
-    "title": "さまざまな程度の腎機能を示す高齢のネコにおける上皮小体ホルモン濃度",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/6/1/6_70/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "歯学"
-  },
-  {
-    "title": "腎生検の適応・実施方法・留意点",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_5/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "薬学"
-  },
-  {
-    "title": "イヌ、ネコの糸球体疾患の基礎 －病理発生と形態学的分類－",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_12/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "一般工学・総合工学"
-  },
-  {
-    "title": "日本獣医腎泌尿器学会記念講演 Dr. Geroge E. Lees 講演レポート",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_21/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "ナノ・材料科学"
-  },
-  {
-    "title": "シスタチンＣの臨床的意義（ネコを中心に）",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_27/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "建築学・土木工学"
-  },
-  {
-    "title": "血清リン濃度に関連した諸問題とリン吸着剤について",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_37/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "機械工学"
-  },
-  {
-    "title": "蛋白尿・微量アルブミン尿の検出法および管理法",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_42/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "電気電子工学"
-  },
-  {
-    "title": "尿道カテーテル挿入法",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_45/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "情報科学"
-  },
-  {
-    "title": "ネコの尿管結石症に対する外科治療",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_51/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "環境学"
-  },
-  {
-    "title": "片側異所性尿管瘤により排尿困難を呈したネコの１例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_61/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "学際科学"
-  },
-  {
-    "title": "一過性ファンコーニ症候群を疑ったシー・ズーの1例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_66/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "哲学・宗教"
-  },
-  {
-    "title": "イヌの尿膣に対して外陰部形成術を実施した2症例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_71/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "文学・言語学・芸術学"
-  },
-  {
-    "title": "尿試験紙による尿蛋白/クレアチニン比評価の検討",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_76/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "人類学・史学・地理学"
-  },
-  {
-    "title": "日本獣医生命科学大学動物医療センター腎臓科に紹介されたイヌおよびネコに対する一次診療施設での尿検査の実施率に関する回顧的調査",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_81/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "法学・政治学"
-  },
-  {
-    "title": "急性腎障害のネコにおける予後因子 および予後指標",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_84/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "経済学・経営学"
-  },
-  {
-    "title": "腎尿細管機能の指標としての イヌのシスタチンの初期評価",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_85/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "社会学"
-  },
-  {
-    "title": "腎移植を受けた26頭のイヌの転帰",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_86/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "心理学・教育学"
-  },
-  {
-    "title": "イヌのアミロイド腎症：シャー・ペイと非シャー・ペイの比較に関する91例の回顧的研究",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/5/1/5_87/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "数学"
-  },
-  {
-    "title": "尿路感染症（UTI）の定義と発生機序",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_6/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "物理学"
-  },
-  {
-    "title": "臨床現場におけるUTI （細菌、真菌）の診断、治療",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_9/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "化学"
-  },
-  {
-    "title": "ヒト泌尿器系検体における細菌と耐性菌の検出状況～大学病院検査室の事例を中心に〜",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_17/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "地球科学・天文学"
-  },
-  {
-    "title": "多剤耐性菌感染症に対する抗菌薬使用法 ～尿路感染症由来菌に対するゲンタマイシンの有効性～",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_26/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "生物学・生命科学・基礎医学"
-  },
-  {
-    "title": "慢性腎疾患における皮下輸液を再考する",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_32/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "農学・食品科学"
-  },
-  {
-    "title": "尿沈渣標本の評価法",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_38/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "一般医学・社会医学・看護学"
-  },
-  {
-    "title": "腎病理から逆流性腎症の進行による末期腎不全と診断された若齢犬の1例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_50/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "臨床医学"
-  },
-  {
-    "title": "イヌの原発性膀胱リンパ腫の1例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_55/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "歯学"
-  },
-  {
-    "title": "健常ネコに対するテモカプリル経口投与後の血漿中テモカプリラートの薬物動態",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_59/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "薬学"
-  },
-  {
-    "title": "ネフローゼ症候群を伴う、あるいは伴わない糸球体疾患のイヌにおけるシグナルメント、臨床病理学的所見、組織診断および予後の比較",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_63/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "一般工学・総合工学"
-  },
-  {
-    "title": "イヌにおける慢性高窒素血症性腎疾患と重度の歯周病の関連",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_64/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "ナノ・材料科学"
-  },
-  {
-    "title": "急性腎障害のイヌにおける全身性高血圧の発生およびベシル酸アムロジピンによる治療",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/4/1/4_65/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "建築学・土木工学"
-  },
-  {
-    "title": "急性腎不全（ARF）と急性腎障害（AKI）の定義と診断基準",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/3/1/3_6/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "機械工学"
-  },
-  {
-    "title": "急性腎不全（ARF）と急性腎障害（AKI）―病理学的側面―",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/3/1/3_10/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "電気電子工学"
-  },
-  {
-    "title": "急性腎不全（ARF）と急性腎障害（AKI）―治療へのアプローチ―",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/3/1/3_16/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "情報科学"
-  },
-  {
-    "title": "尿路疾患に対する膀胱鏡の臨床応用",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/3/1/3_24/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "環境学"
-  },
-  {
-    "title": "全身性高血圧に関連した眼病変とその管理",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/3/1/3_29/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "学際科学"
-  },
-  {
-    "title": "日本国内のイヌとネコの尿石症の疫学的考察",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/3/1/3_36/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "哲学・宗教"
-  },
-  {
-    "title": "先天性水腎症および巨大尿管症を伴った片側性異所性尿管症のイヌの一症例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/3/1/3_48/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "文学・言語学・芸術学"
-  },
-  {
-    "title": "A case of dog suspected medullary cystic kidney disease",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/3/1/3_53/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "人類学・史学・地理学"
-  },
-  {
-    "title": "重症度の異なるステージでの自然発症性慢性 腎臓病のイヌにおけるカルシウムおよび リンの恒常性",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/3/1/3_58/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "法学・政治学"
-  },
-  {
-    "title": "甲状腺機能亢進症の治療を受けたネコにおける高窒素血症を伴う医原性甲状腺機能低下症と生存期間の短縮との関連",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/3/1/3_60/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "経済学・経営学"
-  },
-  {
-    "title": "小動物の先天性腎疾患",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/2/1/2_6/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "社会学"
-  },
-  {
-    "title": "腎機能の診断",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/2/1/2_14/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "心理学・教育学"
-  },
-  {
-    "title": "ベラプロストナトリウム（BPS）によるネコの慢性腎臓病の治療",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/2/1/2_19/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "数学"
-  },
-  {
-    "title": "イヌとネコの腎臓病における透析療法",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/2/1/2_26/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "物理学"
-  },
-  {
-    "title": "移植療法",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/2/1/2_31/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "化学"
-  },
-  {
-    "title": "心腎連関",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/2/1/2_38/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "地球科学・天文学"
-  },
-  {
-    "title": "巣状糸球体硬化症の進行による末期腎不全と診断されたイヌの1例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/2/1/2_46/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "生物学・生命科学・基礎医学"
-  },
-  {
-    "title": "C3a受容体欠損はMRL/lprマウスの腎傷害発症を早める",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/2/1/2_52/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "農学・食品科学"
-  },
-  {
-    "title": "甲状腺機能低下症のイヌの糸球体濾過量に対するチロキシン補充の影響",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/2/1/2_55/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "一般医学・社会医学・看護学"
-  },
-  {
-    "title": "ネコにおける高窒素血症の発生予測の評価 R.E. Jepson, D. Brodbelt, C. Vallance, H.M. Syme, and J. Elliott J Vet Intern Med 2009; 23: 806-813",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/2/1/2_56/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "臨床医学"
-  },
-  {
-    "title": "健康なイヌにおける循環レニン・アンギオテンシン・アルドステロン系に対するピモベンダンおよびフロセミドの急性効果",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/2/1/2_57/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "歯学"
   },
   {
     "title": "巻頭言",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_1/_article/-char/ja",
     "journal": "生産管理",
-    "category": "薬学"
+    "category": "地球科学・天文学"
   },
   {
     "title": "目次",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_3/_article/-char/ja",
     "journal": "生産管理",
-    "category": "一般工学・総合工学"
+    "category": "生物学・生命科学・基礎医学"
   },
   {
     "title": "多製品での再利用を考慮した部品共通化設計に関する研究 ―車載用リチウムイオン電池（LIB）を例に―",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_7/_article/-char/ja",
     "journal": "生産管理",
-    "category": "ナノ・材料科学"
+    "category": "農学・食品科学"
   },
   {
     "title": "半導体製造装置ユニットメーカーの生産プロセスの複雑化に伴う失敗コストに関する事例研究",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_19/_article/-char/ja",
     "journal": "生産管理",
-    "category": "建築学・土木工学"
+    "category": "一般医学・社会医学・看護学"
   },
   {
     "title": "中小ものづくり企業におけるDX推進フレームワークの考察 ―石川メッキ工業を事例として―",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_31/_article/-char/ja",
     "journal": "生産管理",
-    "category": "機械工学"
+    "category": "臨床医学"
   },
   {
     "title": "SNSマーケティング分析も用いた統計学授業による課題発見型データサイエンス教育に関する研究 その３",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_43/_article/-char/ja",
     "journal": "生産管理",
-    "category": "電気電子工学"
+    "category": "歯学"
   },
   {
     "title": "コーポレート・ガバナンスの対象としての企業と利益獲得 ―資本主義体制下における企業に対するアプローチを中心として―",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_49/_article/-char/ja",
     "journal": "生産管理",
-    "category": "情報科学"
+    "category": "薬学"
   },
   {
     "title": "複雑な産業用フィールドネットワークの全体像とその体系化に向けた試論",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_55/_article/-char/ja",
     "journal": "生産管理",
-    "category": "環境学"
+    "category": "一般工学・総合工学"
   },
   {
     "title": "中小企業における業務価値向上のためのマネジメント成熟度モデルの構築",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_61/_article/-char/ja",
     "journal": "生産管理",
-    "category": "学際科学"
+    "category": "ナノ・材料科学"
   },
   {
     "title": "「なでしこ銘柄」表彰と女性活躍推進施策の中長期的効果に関する実証分析",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_67/_article/-char/ja",
     "journal": "生産管理",
-    "category": "哲学・宗教"
+    "category": "建築学・土木工学"
   },
   {
     "title": "専門家経験値のナレッジ化による生産システム設計ナビゲーション",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_73/_article/-char/ja",
     "journal": "生産管理",
-    "category": "文学・言語学・芸術学"
+    "category": "機械工学"
   },
   {
     "title": "日本企業の労働生産性の低下に対するエージェンシー理論による考察",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_79/_article/-char/ja",
     "journal": "生産管理",
-    "category": "人類学・史学・地理学"
+    "category": "電気電子工学"
   },
   {
     "title": "肥満・痩身児抽出に向けた乳幼児期BMIパーセンタイルの軌跡分析 ―60か月時点に基づく縦断解析―",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_85/_article/-char/ja",
     "journal": "生産管理",
-    "category": "法学・政治学"
+    "category": "情報科学"
   },
   {
     "title": "「定員割れ私立大学」と「教育の質」についての一考察 ―経営学領域を中心に―",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_91/_article/-char/ja",
     "journal": "生産管理",
-    "category": "経済学・経営学"
+    "category": "環境学"
   },
   {
     "title": "若年成人女性における妥当身体活力指標の提案 ―BMI変動解析を用いた検証―",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_97/_article/-char/ja",
     "journal": "生産管理",
-    "category": "社会学"
+    "category": "学際科学"
   },
   {
     "title": "空き家問題における過疎地域の分類に関する研究",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_103/_article/-char/ja",
     "journal": "生産管理",
-    "category": "心理学・教育学"
+    "category": "哲学・宗教"
   },
   {
     "title": "幼児期における生活時間の標準化からみた運動能力の特徴 ―健康経営の基盤形成に向けた基礎的検討―",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_110/_article/-char/ja",
     "journal": "生産管理",
-    "category": "数学"
+    "category": "文学・言語学・芸術学"
   },
   {
     "title": "奥付",
     "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/1/33_1_117/_article/-char/ja",
     "journal": "生産管理",
+    "category": "人類学・史学・地理学"
+  },
+  {
+    "title": "巻頭言",
+    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_1/_article/-char/ja",
+    "journal": "生産管理",
+    "category": "法学・政治学"
+  },
+  {
+    "title": "目次",
+    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_3/_article/-char/ja",
+    "journal": "生産管理",
+    "category": "経済学・経営学"
+  },
+  {
+    "title": "ホワイトカラー業務における問題解決手法に求められる要件の考察 －問題解決手法の活用状況と意識調査の分析を通じて－",
+    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_5/_article/-char/ja",
+    "journal": "生産管理",
+    "category": "社会学"
+  },
+  {
+    "title": "DXスキル成熟度可視化によるDX推進支援フレームワーク構築の経緯と展望",
+    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_15/_article/-char/ja",
+    "journal": "生産管理",
+    "category": "心理学・教育学"
+  },
+  {
+    "title": "IKEAのローコスト戦略と日本市場展開の進化 ―広島県府中町への常設新店舗の戦略的位置付けを中心とした考察―",
+    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_21/_article/-char/ja",
+    "journal": "生産管理",
+    "category": "数学"
+  },
+  {
+    "title": "データサイエンスを活用したマーケティング予測と大学教育への応用 ― 退会予測を事例としたPBL形式の学習プログラムの開発と課題解決の試み ―",
+    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_27/_article/-char/ja",
+    "journal": "生産管理",
     "category": "物理学"
   },
   {
-    "title": "下部尿路疾患にまつわる私的オムニバス",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_8/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
+    "title": "健康経営に向けた人的資源の身体的活力形成に関する検証 ―若年成人における運動習慣の変容と体組成・身体機能の比較―",
+    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_33/_article/-char/ja",
+    "journal": "生産管理",
     "category": "化学"
   },
   {
-    "title": "ネコの下部尿路疾患：最善の治療法の選択",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_14/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
+    "title": "AI（人工知能）からの構造的遅れ ―多方面のリスク発生―",
+    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_39/_article/-char/ja",
+    "journal": "生産管理",
     "category": "地球科学・天文学"
   },
   {
-    "title": "ポドサイトの上皮−間葉転換（EMT）はポドサイト機能障害と蛋白尿を導く潜在的経路である",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_62/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
+    "title": "奥付",
+    "url": "https://www.jstage.jst.go.jp/article/seisankanri/33/2/33_2_45/_article/-char/ja",
+    "journal": "生産管理",
     "category": "生物学・生命科学・基礎医学"
-  },
-  {
-    "title": "IRIS（the International Renal Interest Society； 国際獣医腎臓病研究グループ）について",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_22/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "農学・食品科学"
-  },
-  {
-    "title": "慢性腎臓病における尿中蛋白について",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_27/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "一般医学・社会医学・看護学"
-  },
-  {
-    "title": "早期慢性腎臓病（CKD）の検出ツールとして腎臓の超音波検査を考える",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_33/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "臨床医学"
-  },
-  {
-    "title": "イヌとネコの慢性腎臓病に対するアンジオテンシン変換酵素阻害薬療法",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_39/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "歯学"
-  },
-  {
-    "title": "イヌおよびネコにおける慢性腎臓病の食事療法",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_46/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "薬学"
-  },
-  {
-    "title": "膀胱全摘出術を実施したイヌの8例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_56/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "一般工学・総合工学"
-  },
-  {
-    "title": "慢性弁膜症のイヌにおける高窒素血症および糸球体濾過量",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_65/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "ナノ・材料科学"
-  },
-  {
-    "title": "肺出血および細線維性糸球体腎炎（肺腎症候群）の イヌの1例",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_66/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "建築学・土木工学"
-  },
-  {
-    "title": "ネコの腎性急性腎不全：32症例（1997-2004） Stefanie Worwag and Cathy E. Lanston J Am Vet Med Assoc. 2008 Mar 1; 232（5）: 728-732",
-    "url": "https://www.jstage.jst.go.jp/article/javnu/1/1/1_67/_article/-char/ja",
-    "journal": "日本獣医腎泌尿器学会誌",
-    "category": "機械工学"
-  },
-  {
-    "title": "Food habits of sika deer (Cervus nippon) and their ecological influence on the vegetation of Miyajima Island",
-    "url": "https://www.jstage.jst.go.jp/article/hikobia/9/1/9_93/_article/-char/ja",
-    "journal": "Hikobia",
-    "category": "電気電子工学"
-  },
-  {
-    "title": "宮島におけるコシダ（Dicranopteris linearis）とウラジロ（Gleichenia japonica）の分布様式とそれら2種の森林群落へ及ぼす影響",
-    "url": "https://www.jstage.jst.go.jp/article/hikobia/13/3/13_387/_article/-char/ja",
-    "journal": "ヒコビア",
-    "category": "情報科学"
-  },
-  {
-    "title": "広島市牛田山におけるマツ枯れによる森林植生の変化",
-    "url": "https://www.jstage.jst.go.jp/article/hikobia/11/1/11_85/_article/-char/ja",
-    "journal": "ヒコビア",
-    "category": "環境学"
   }
 ];
